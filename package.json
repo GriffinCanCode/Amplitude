@@ -1,0 +1,51 @@
+{
+  "name": "amplitude-ukulele-learning",
+  "version": "1.0.0",
+  "description": "AI-powered baritone ukulele learning system with real-time feedback",
+  "private": true,
+  "workspaces": [
+    "frontend",
+    "backend"
+  ],
+  "scripts": {
+    "dev": "concurrently \"npm run dev:backend\" \"npm run dev:frontend\"",
+    "build": "npm run build:backend && npm run build:frontend",
+    "start": "npm run build:backend && cd backend && node dist/index.js",
+    "lint": "concurrently \"npm run lint:backend\" \"npm run lint:frontend\"",
+    "type-check": "concurrently \"npm run type-check:backend\" \"npm run type-check:frontend\"",
+    "test": "concurrently \"npm run test:backend\" \"npm run test:frontend\"",
+    "test:coverage": "concurrently \"npm run test:coverage:backend\" \"npm run test:coverage:frontend\"",
+    "dev:frontend": "cd frontend && vite",
+    "dev:backend": "cd backend && tsx watch src/index.ts",
+    "build:frontend": "cd frontend && vue-tsc && vite build",
+    "build:backend": "cd backend && tsc && tsc-alias",
+    "lint:frontend": "cd frontend && eslint src --ext .vue,.ts --fix",
+    "lint:backend": "cd backend && eslint src --ext .ts --fix",
+    "type-check:frontend": "cd frontend && vue-tsc --noEmit",
+    "type-check:backend": "cd backend && tsc --noEmit",
+    "test:frontend": "cd frontend && vitest",
+    "test:backend": "cd backend && vitest",
+    "test:coverage:frontend": "cd frontend && vitest --coverage",
+    "test:coverage:backend": "cd backend && vitest --coverage"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.0"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=9.0.0"
+  },
+  "keywords": [
+    "ukulele",
+    "music-learning",
+    "ai",
+    "computer-vision",
+    "audio-processing",
+    "tablature"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@types/node": "^24.2.0"
+  }
+}

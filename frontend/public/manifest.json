@@ -1,0 +1,20 @@
+{
+  "name": "Amplitude - Ukulele Practice",
+  "short_name": "Amplitude",
+  "description": "AI-powered ukulele learning and practice application",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#1a1a1a",
+  "theme_color": "#3b82f6",
+  "orientation": "landscape-primary",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ],
+  "categories": ["music", "education", "entertainment"],
+  "lang": "en",
+  "scope": "/"
+}

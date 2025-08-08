@@ -1,0 +1,210 @@
+> tsc && tsc-alias
+
+[96msrc/cache/test-integration.ts[0m:[93m19[0m:[93m11[0m - [91merror[0m[90m TS6133: [0m'testKey' is declared but its value is never read.
+
+[7m19[0m     const testKey = cacheManager.generateKey('test', 'integration');
+[7m  [0m [91m          ~~~~~~~[0m
+
+[96msrc/controllers/tuning.ts[0m:[93m7[0m:[93m8[0m - [91merror[0m[90m TS6133: [0m'RealTimeTuningRequest' is declared but its value is never read.
+
+[7m7[0m   type RealTimeTuningRequest,
+[7m [0m [91m       ~~~~~~~~~~~~~~~~~~~~~[0m
+
+[96msrc/controllers/tuning.ts[0m:[93m8[0m:[93m8[0m - [91merror[0m[90m TS6133: [0m'PitchDetectionResult' is declared but its value is never read.
+
+[7m8[0m   type PitchDetectionResult,
+[7m [0m [91m       ~~~~~~~~~~~~~~~~~~~~[0m
+
+[96msrc/controllers/tuning.ts[0m:[93m9[0m:[93m8[0m - [91merror[0m[90m TS6133: [0m'TuningAnalysis' is declared but its value is never read.
+
+[7m9[0m   type TuningAnalysis
+[7m [0m [91m       ~~~~~~~~~~~~~~[0m
+
+[96msrc/controllers/tuning.ts[0m:[93m74[0m:[93m38[0m - [91merror[0m[90m TS6133: [0m'bufferSize' is declared but its value is never read.
+
+[7m74[0m       const { audioData, sampleRate, bufferSize } = request.body;
+[7m  [0m [91m                                     ~~~~~~~~~~[0m
+
+[96msrc/controllers/tuning.ts[0m:[93m129[0m:[93m75[0m - [91merror[0m[90m TS6133: [0m'request' is declared but its value is never read.
+
+[7m129[0m     fastify.get('/api/tuning/realtime', { websocket: true }, (connection, request) => {
+[7m   [0m [91m                                                                          ~~~~~~~[0m
+
+[96msrc/controllers/tuning.ts[0m:[93m130[0m:[93m29[0m - [91merror[0m[90m TS2339: [0mProperty 'socket' does not exist on type 'WebSocket'.
+
+[7m130[0m       const ws = connection.socket as TuningWebSocket;
+[7m   [0m [91m                            ~~~~~~[0m
+
+[96msrc/controllers/tuning.ts[0m:[93m137[0m:[93m41[0m - [91merror[0m[90m TS1308: [0m'await' expressions are only allowed within async functions and at the top levels of modules.
+
+[7m137[0m       const { createWebSocketLogger } = await import('../middleware/logging.js');
+[7m   [0m [91m                                        ~~~~~[0m
+
+  [96msrc/controllers/tuning.ts[0m:[93m129[0m:[93m62[0m
+    [7m129[0m     fastify.get('/api/tuning/realtime', { websocket: true }, (connection, request) => {
+    [7m   [0m [96m                                                             ~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+    Did you mean to mark this function as 'async'?
+
+[96msrc/controllers/tuning.ts[0m:[93m220[0m:[93m44[0m - [91merror[0m[90m TS6133: [0m'request' is declared but its value is never read.
+
+[7m220[0m   fastify.get('/api/tuning/health', async (request, reply) => {
+[7m   [0m [91m                                           ~~~~~~~[0m
+
+[96msrc/controllers/tuning.ts[0m:[93m220[0m:[93m53[0m - [91merror[0m[90m TS6133: [0m'reply' is declared but its value is never read.
+
+[7m220[0m   fastify.get('/api/tuning/health', async (request, reply) => {
+[7m   [0m [91m                                                    ~~~~~[0m
+
+[96msrc/controllers/tuning.ts[0m:[93m230[0m:[93m47[0m - [91merror[0m[90m TS6133: [0m'request' is declared but its value is never read.
+
+[7m230[0m   fastify.get('/api/tuning/reference', async (request, reply) => {
+[7m   [0m [91m                                              ~~~~~~~[0m
+
+[96msrc/controllers/tuning.ts[0m:[93m230[0m:[93m56[0m - [91merror[0m[90m TS6133: [0m'reply' is declared but its value is never read.
+
+[7m230[0m   fastify.get('/api/tuning/reference', async (request, reply) => {
+[7m   [0m [91m                                                       ~~~~~[0m
+
+[96msrc/controllers/tuning.ts[0m:[93m249[0m:[93m3[0m - [91merror[0m[90m TS6133: [0m'fastify' is declared but its value is never read.
+
+[7m249[0m   fastify: FastifyInstance
+[7m   [0m [91m  ~~~~~~~[0m
+
+[96msrc/middleware/index.ts[0m:[93m8[0m:[93m3[0m - [91merror[0m[90m TS1205: [0mRe-exporting a type when 'isolatedModules' is enabled requires using 'export type'.
+
+[7m8[0m   LoggedRequest,
+[7m [0m [91m  ~~~~~~~~~~~~~[0m
+
+[96msrc/models/SongModel.ts[0m:[93m21[0m:[93m11[0m - [91merror[0m[90m TS2375: [0mType '{ tabsJson: string; chordsJson: string; progressionJson: string; tagsJson: string; timeSignatureNumerator: number; timeSignatureDenominator: number; difficulty: "beginner" | "intermediate" | "advanced"; ... 12 more ...; duration?: number | undefined; }' is not assignable to type 'Omit<DatabaseSong, "id" | "createdAt" | "updatedAt">' with 'exactOptionalPropertyTypes: true'. Consider adding 'undefined' to the types of the target's properties.
+  Types of property 'duration' are incompatible.
+    Type 'number | undefined' is not assignable to type 'number'.
+      Type 'undefined' is not assignable to type 'number'.
+
+[7m21[0m     const dbSong: Omit<DatabaseSong, 'id' | 'createdAt' | 'updatedAt'> = {
+[7m  [0m [91m          ~~~~~~[0m
+
+[96msrc/models/SongModel.ts[0m:[93m153[0m:[93m7[0m - [91merror[0m[90m TS2322: [0mType 'Date' is not assignable to type 'string'.
+
+[7m153[0m       updatedAt: updatedSong.updatedAt,
+[7m   [0m [91m      ~~~~~~~~~[0m
+
+  [96msrc/types/index.ts[0m:[93m173[0m:[93m3[0m
+    [7m173[0m   updatedAt: string;
+    [7m   [0m [96m  ~~~~~~~~~[0m
+    The expected type comes from property 'updatedAt' which is declared here on type 'Partial<DatabaseSong>'
+
+[96msrc/models/SongModel.ts[0m:[93m184[0m:[93m27[0m - [91merror[0m[90m TS2358: [0mThe left-hand side of an 'instanceof' expression must be of type 'any', an object type or a type parameter.
+
+[7m184[0m       .map(([, value]) => value instanceof Date ? value.toISOString() : value);
+[7m   [0m [91m                          ~~~~~[0m
+
+[96msrc/services/audio-processing.ts[0m:[93m85[0m:[93m17[0m - [91merror[0m[90m TS6133: [0m'stringName' is declared but its value is never read.
+
+[7m85[0m     for (const [stringName, stringData] of Object.entries(BARITONE_UKULELE_TUNING)) {
+[7m  [0m [91m                ~~~~~~~~~~[0m
+
+[96msrc/services/audio-processing.ts[0m:[93m127[0m:[93m23[0m - [91merror[0m[90m TS2532: [0mObject is possibly 'undefined'.
+
+[7m127[0m         const delta = audioData[i] - audioData[i + tau];
+[7m   [0m [91m                      ~~~~~~~~~~~~[0m
+
+[96msrc/services/audio-processing.ts[0m:[93m127[0m:[93m38[0m - [91merror[0m[90m TS2532: [0mObject is possibly 'undefined'.
+
+[7m127[0m         const delta = audioData[i] - audioData[i + tau];
+[7m   [0m [91m                                     ~~~~~~~~~~~~~~~~~~[0m
+
+[96msrc/services/audio-processing.ts[0m:[93m195[0m:[93m20[0m - [91merror[0m[90m TS2345: [0mArgument of type 'number | undefined' is not assignable to parameter of type 'number'.
+  Type 'undefined' is not assignable to type 'number'.
+
+[7m195[0m       if (Math.abs(processedData[i]) < threshold) {
+[7m   [0m [91m                   ~~~~~~~~~~~~~~~~[0m
+
+[96msrc/services/audio-processing.ts[0m:[93m203[0m:[93m20[0m - [91merror[0m[90m TS2345: [0mArgument of type 'number | undefined' is not assignable to parameter of type 'number'.
+  Type 'undefined' is not assignable to type 'number'.
+
+[7m203[0m       if (Math.abs(processedData[processedData.length - i]) < threshold) {
+[7m   [0m [91m                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[96msrc/services/audio-processing.ts[0m:[93m216[0m:[93m24[0m - [91merror[0m[90m TS2532: [0mObject is possibly 'undefined'.
+
+[7m216[0m         autocorr[i] += processedData[j] * processedData[j + i];
+[7m   [0m [91m                       ~~~~~~~~~~~~~~~~[0m
+
+[96msrc/services/audio-processing.ts[0m:[93m216[0m:[93m43[0m - [91merror[0m[90m TS2532: [0mObject is possibly 'undefined'.
+
+[7m216[0m         autocorr[i] += processedData[j] * processedData[j + i];
+[7m   [0m [91m                                          ~~~~~~~~~~~~~~~~~~~~[0m
+
+[96msrc/services/audio-processing.ts[0m:[93m325[0m:[93m31[0m - [91merror[0m[90m TS2339: [0mProperty 'createComplexArray' does not exist on type 'FFT'.
+
+[7m325[0m     const complexResult = fft.createComplexArray();
+[7m   [0m [91m                              ~~~~~~~~~~~~~~~~~~[0m
+
+[96msrc/services/audio-processing.ts[0m:[93m326[0m:[93m9[0m - [91merror[0m[90m TS2339: [0mProperty 'realTransform' does not exist on type 'FFT'.
+
+[7m326[0m     fft.realTransform(complexResult, windowedData);
+[7m   [0m [91m        ~~~~~~~~~~~~~[0m
+
+[96msrc/services/audio-processing.ts[0m:[93m343[0m:[93m11[0m - [91merror[0m[90m TS2532: [0mObject is possibly 'undefined'.
+
+[7m343[0m       if (magnitudes[i] > maxMagnitude) {
+[7m   [0m [91m          ~~~~~~~~~~~~~[0m
+
+[96msrc/services/audio-processing.ts[0m:[93m344[0m:[93m9[0m - [91merror[0m[90m TS2322: [0mType 'number | undefined' is not assignable to type 'number'.
+  Type 'undefined' is not assignable to type 'number'.
+
+[7m344[0m         maxMagnitude = magnitudes[i];
+[7m   [0m [91m        ~~~~~~~~~~~~[0m
+
+[96msrc/services/audio-processing.ts[0m:[93m383[0m:[93m47[0m - [91merror[0m[90m TS6133: [0m'cutoffFreq' is declared but its value is never read.
+
+[7m383[0m   private highPassFilter(audioData: number[], cutoffFreq: number): number[] {
+[7m   [0m [91m                                              ~~~~~~~~~~[0m
+
+[96msrc/services/audio-processing.ts[0m:[93m389[0m:[93m30[0m - [91merror[0m[90m TS2532: [0mObject is possibly 'undefined'.
+
+[7m389[0m       filtered[i] = alpha * (filtered[i - 1] + audioData[i] - audioData[i - 1]);
+[7m   [0m [91m                             ~~~~~~~~~~~~~~~[0m
+
+[96msrc/services/audio-processing.ts[0m:[93m389[0m:[93m48[0m - [91merror[0m[90m TS2532: [0mObject is possibly 'undefined'.
+
+[7m389[0m       filtered[i] = alpha * (filtered[i - 1] + audioData[i] - audioData[i - 1]);
+[7m   [0m [91m                                               ~~~~~~~~~~~~[0m
+
+[96msrc/services/audio-processing.ts[0m:[93m389[0m:[93m63[0m - [91merror[0m[90m TS2532: [0mObject is possibly 'undefined'.
+
+[7m389[0m       filtered[i] = alpha * (filtered[i - 1] + audioData[i] - audioData[i - 1]);
+[7m   [0m [91m                                                              ~~~~~~~~~~~~~~~~[0m
+
+[96msrc/services/audio-processing.ts[0m:[93m392[0m:[93m5[0m - [91merror[0m[90m TS2322: [0mType '(number | undefined)[]' is not assignable to type 'number[]'.
+  Type 'number | undefined' is not assignable to type 'number'.
+    Type 'undefined' is not assignable to type 'number'.
+
+[7m392[0m     return filtered;
+[7m   [0m [91m    ~~~~~~[0m
+
+[96msrc/services/audio-processing.ts[0m:[93m413[0m:[93m11[0m - [91merror[0m[90m TS6133: [0m'semitoneRatio' is declared but its value is never read.
+
+[7m413[0m     const semitoneRatio = Math.pow(2, 1/12);
+[7m   [0m [91m          ~~~~~~~~~~~~~[0m
+
+[96msrc/services/audio-processing.ts[0m:[93m426[0m:[93m7[0m - [91merror[0m[90m TS2322: [0mType 'string | undefined' is not assignable to type 'string'.
+  Type 'undefined' is not assignable to type 'string'.
+
+[7m426[0m       note: noteNames[noteIndex < 0 ? noteIndex + 12 : noteIndex],
+[7m   [0m [91m      ~~~~[0m
+
+  [96msrc/services/audio-processing.ts[0m:[93m408[0m:[93m49[0m
+    [7m408[0m   private frequencyToNote(frequency: number): { note: string; octave: number } {
+    [7m   [0m [96m                                                ~~~~[0m
+    The expected type comes from property 'note' which is declared here on type '{ note: string; octave: number; }'
+
+
+Found 35 errors in 5 files.
+
+Errors  Files
+     1  src/cache/test-integration.ts[90m:19[0m
+    12  src/controllers/tuning.ts[90m:7[0m
+     1  src/middleware/index.ts[90m:8[0m
+     3  src/models/SongModel.ts[90m:21[0m
+    18  src/services/audio-processing.ts[90m:85[0m

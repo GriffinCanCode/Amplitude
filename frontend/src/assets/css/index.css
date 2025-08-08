@@ -1,0 +1,30 @@
+/* 
+ * Amplitude CSS Architecture
+ * Modular, maintainable CSS following Tailwind 2025 best practices
+ * 
+ * Structure:
+ * - base/     : Foundation styles (fonts, reset, scrollbar)
+ * - components/: Reusable UI components (buttons, cards, inputs, music components)
+ * - utilities/: Custom utility classes (animations, text, gradients, effects)
+ * - views/    : Vue-specific view styles
+ */
+
+@import 'tailwindcss/base';
+@import 'tailwindcss/components';
+@import 'tailwindcss/utilities';
+
+/* Base styles */
+@import './base/index.css';
+
+/* Component styles */
+@layer components {
+  @import './components/index.css';
+}
+
+/* Utility styles */
+@layer utilities {
+  @import './utilities/index.css';
+}
+
+/* View-specific styles */
+@import './views/index.css';

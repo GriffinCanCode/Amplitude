@@ -1,0 +1,175 @@
+> vue-tsc && vite build
+
+[96msrc/components/examples/CachedSongSearch.vue[0m:[93m207[0m:[93m5[0m - [91merror[0m[90m TS2322: [0mType 'ComputedRef<string>' is not assignable to type 'string'.
+
+[7m207[0m     key: computed(() => `search:${searchQuery.value.artist}:${searchQuery.value.title}`)
+[7m   [0m [91m    ~~~[0m
+
+  [96msrc/composables/useCache.ts[0m:[93m159[0m:[93m42[0m
+    [7m159[0m   cacheKey: { configKey: CacheConfigKey; key: string },
+    [7m   [0m [96m                                         ~~~[0m
+    The expected type comes from property 'key' which is declared here on type '{ configKey: "API_RESPONSES" | "SONGS" | "AUDIO_ANALYSIS" | "PRACTICE_SESSIONS" | "USER_PREFERENCES" | "MEDIA_ASSETS" | "TUNING_REFERENCE"; key: string; }'
+
+[96msrc/components/examples/CachedSongSearch.vue[0m:[93m248[0m:[93m89[0m - [91merror[0m[90m TS2304: [0mCannot find name 'song'.
+
+[7m248[0m     logger.error('Failed to load song details', { operation: 'loadSongDetails', songId: song.id }, err);
+[7m   [0m [91m                                                                                        ~~~~[0m
+
+[96msrc/components/LoggingDemo.vue[0m:[93m288[0m:[93m5[0m - [91merror[0m[90m TS2353: [0mObject literal may only specify known properties, and 'lastUpdated' does not exist in type '{ name: string; email: string; } | { name: string; email: string; }'.
+
+[7m288[0m     lastUpdated: new Date().toISOString(),
+[7m   [0m [91m    ~~~~~~~~~~~[0m
+
+[96msrc/composables/useCache.ts[0m:[93m280[0m:[93m11[0m - [91merror[0m[90m TS2353: [0mObject literal may only specify known properties, and 'songId' does not exist in type 'MediaCacheOptions'.
+
+[7m280[0m           songId: options.songId
+[7m   [0m [91m          ~~~~~~[0m
+
+[96msrc/composables/useCache.ts[0m:[93m286[0m:[93m11[0m - [91merror[0m[90m TS2353: [0mObject literal may only specify known properties, and 'songId' does not exist in type 'MediaCacheOptions'.
+
+[7m286[0m           songId: options.songId
+[7m   [0m [91m          ~~~~~~[0m
+
+[96msrc/main.ts[0m:[93m53[0m:[93m24[0m - [91merror[0m[90m TS2339: [0mProperty '$route' does not exist on type 'ComponentPublicInstance<{}, {}, {}, {}, {}, {}, {}, {}, false, ComponentOptionsBase<any, any, any, any, any, any, any, any, any, {}, {}, string, {}, {}, {}, string, ComponentProvideOptions>, ... 4 more ..., any>'.
+
+[7m53[0m       route: instance?.$route?.path || 'Unknown',
+[7m  [0m [91m                       ~~~~~~[0m
+
+[96msrc/plugins/logger.ts[0m:[93m35[0m:[93m7[0m - [91merror[0m[90m TS2353: [0mObject literal may only specify known properties, and 'framework' does not exist in type 'Partial<LogContext>'.
+
+[7m35[0m       framework: 'Vue.js',
+[7m  [0m [91m      ~~~~~~~~~[0m
+
+[96msrc/plugins/logger.ts[0m:[93m113[0m:[93m33[0m - [91merror[0m[90m TS2339: [0mProperty 'loadEventEnd' does not exist on type 'PerformanceEntry'.
+
+[7m113[0m                 loadTime: entry.loadEventEnd - entry.loadEventStart,
+[7m   [0m [91m                                ~~~~~~~~~~~~[0m
+
+[96msrc/plugins/logger.ts[0m:[93m113[0m:[93m54[0m - [91merror[0m[90m TS2339: [0mProperty 'loadEventStart' does not exist on type 'PerformanceEntry'.
+
+[7m113[0m                 loadTime: entry.loadEventEnd - entry.loadEventStart,
+[7m   [0m [91m                                                     ~~~~~~~~~~~~~~[0m
+
+[96msrc/plugins/logger.ts[0m:[93m114[0m:[93m41[0m - [91merror[0m[90m TS2339: [0mProperty 'domContentLoadedEventEnd' does not exist on type 'PerformanceEntry'.
+
+[7m114[0m                 domContentLoaded: entry.domContentLoadedEventEnd - entry.domContentLoadedEventStart,
+[7m   [0m [91m                                        ~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[96msrc/plugins/logger.ts[0m:[93m114[0m:[93m74[0m - [91merror[0m[90m TS2339: [0mProperty 'domContentLoadedEventStart' does not exist on type 'PerformanceEntry'.
+
+[7m114[0m                 domContentLoaded: entry.domContentLoadedEventEnd - entry.domContentLoadedEventStart,
+[7m   [0m [91m                                                                         ~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[96msrc/plugins/logger.ts[0m:[93m115[0m:[93m35[0m - [91merror[0m[90m TS2339: [0mProperty 'responseEnd' does not exist on type 'PerformanceEntry'.
+
+[7m115[0m                 firstPaint: entry.responseEnd - entry.requestStart,
+[7m   [0m [91m                                  ~~~~~~~~~~~[0m
+
+[96msrc/plugins/logger.ts[0m:[93m115[0m:[93m55[0m - [91merror[0m[90m TS2339: [0mProperty 'requestStart' does not exist on type 'PerformanceEntry'.
+
+[7m115[0m                 firstPaint: entry.responseEnd - entry.requestStart,
+[7m   [0m [91m                                                      ~~~~~~~~~~~~[0m
+
+[96msrc/services/audio-capture.ts[0m:[93m60[0m:[93m11[0m - [91merror[0m[90m TS2353: [0mObject literal may only specify known properties, and 'latency' does not exist in type 'MediaTrackConstraints'.
+
+[7m60[0m           latency: 0, // Minimize latency
+[7m  [0m [91m          ~~~~~~~[0m
+
+[96msrc/services/audio-capture.ts[0m:[93m296[0m:[93m10[0m - [91merror[0m[90m TS2554: [0mExpected 1-2 arguments, but got 3.
+
+[7m296[0m       }, error as Error);
+[7m   [0m [91m         ~~~~~~~~~~~~~~[0m
+
+[96msrc/services/cache/index.ts[0m:[93m45[0m:[93m8[0m - [91merror[0m[90m TS2307: [0mCannot find module '../composables/useCache' or its corresponding type declarations.
+
+[7m45[0m } from '../composables/useCache';
+[7m  [0m [91m       ~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[96msrc/services/cache/index.ts[0m:[93m115[0m:[93m8[0m - [91merror[0m[90m TS2554: [0mExpected 1-2 arguments, but got 3.
+
+[7m115[0m     }, error as Error);
+[7m   [0m [91m       ~~~~~~~~~~~~~~[0m
+
+[96msrc/services/cache/index.ts[0m:[93m148[0m:[93m7[0m - [91merror[0m[90m TS2304: [0mCannot find name 'mediaCache'.
+
+[7m148[0m       mediaCache.optimizeStorage(),
+[7m   [0m [91m      ~~~~~~~~~~[0m
+
+[96msrc/services/cache/providers/hybrid-cache.ts[0m:[93m242[0m:[93m10[0m - [91merror[0m[90m TS2554: [0mExpected 1-2 arguments, but got 3.
+
+[7m242[0m       }, error as Error);
+[7m   [0m [91m         ~~~~~~~~~~~~~~[0m
+
+[96msrc/services/cache/providers/indexeddb-cache.ts[0m:[93m105[0m:[93m10[0m - [91merror[0m[90m TS2554: [0mExpected 1-2 arguments, but got 3.
+
+[7m105[0m       }, error as Error);
+[7m   [0m [91m         ~~~~~~~~~~~~~~[0m
+
+[96msrc/services/cache/providers/indexeddb-cache.ts[0m:[93m468[0m:[93m10[0m - [91merror[0m[90m TS2554: [0mExpected 1-2 arguments, but got 3.
+
+[7m468[0m       }, error as Error);
+[7m   [0m [91m         ~~~~~~~~~~~~~~[0m
+
+[96msrc/services/cache/sw-manager.ts[0m:[93m281[0m:[93m9[0m - [91merror[0m[90m TS2322: [0mType 'Uint8Array<ArrayBufferLike>' is not assignable to type 'string | BufferSource'.
+  Type 'Uint8Array<ArrayBufferLike>' is not assignable to type 'ArrayBufferView<ArrayBuffer>'.
+    Types of property 'buffer' are incompatible.
+      Type 'ArrayBufferLike' is not assignable to type 'ArrayBuffer'.
+        Type 'SharedArrayBuffer' is not assignable to type 'ArrayBuffer'.
+          Types of property '[Symbol.toStringTag]' are incompatible.
+            Type '"SharedArrayBuffer"' is not assignable to type '"ArrayBuffer"'.
+
+[7m281[0m         applicationServerKey: vapidPublicKey ? this.urlBase64ToUint8Array(vapidPublicKey) : undefined
+[7m   [0m [91m        ~~~~~~~~~~~~~~~~~~~~[0m
+
+[96msrc/services/cache/sw-manager.ts[0m:[93m412[0m:[93m14[0m - [91merror[0m[90m TS2554: [0mExpected 1-2 arguments, but got 3.
+
+[7m412[0m           }, error as Error);
+[7m   [0m [91m             ~~~~~~~~~~~~~~[0m
+
+[96msrc/services/cached-api.ts[0m:[93m165[0m:[93m10[0m - [91merror[0m[90m TS2554: [0mExpected 1-2 arguments, but got 3.
+
+[7m165[0m       }, error as Error);
+[7m   [0m [91m         ~~~~~~~~~~~~~~[0m
+
+[96msrc/services/index.ts[0m:[93m6[0m:[93m1[0m - [91merror[0m[90m TS2308: [0mModule './audio-capture' has already exported a member named 'ErrorCallback'. Consider explicitly re-exporting to resolve the ambiguity.
+
+[7m6[0m export * from './tuning-websocket'
+[7m [0m [91m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[96msrc/types/index.ts[0m:[93m100[0m:[93m10[0m - [91merror[0m[90m TS2304: [0mCannot find name 'Chord'.
+
+[7m100[0m   chord: Chord;
+[7m   [0m [91m         ~~~~~[0m
+
+[96msrc/types/index.ts[0m:[93m118[0m:[93m16[0m - [91merror[0m[90m TS2304: [0mCannot find name 'ChordProgression'.
+
+[7m118[0m   progression: ChordProgression;
+[7m   [0m [91m               ~~~~~~~~~~~~~~~~[0m
+
+[96msrc/types/index.ts[0m:[93m155[0m:[93m17[0m - [91merror[0m[90m TS2304: [0mCannot find name 'ChordProgression'.
+
+[7m155[0m   progressions: ChordProgression[];
+[7m   [0m [91m                ~~~~~~~~~~~~~~~~[0m
+
+[96msrc/types/index.ts[0m:[93m156[0m:[93m23[0m - [91merror[0m[90m TS2304: [0mCannot find name 'ChordProgression'.
+
+[7m156[0m   currentProgression: ChordProgression | null;
+[7m   [0m [91m                      ~~~~~~~~~~~~~~~~[0m
+
+
+Found 29 errors in 13 files.
+
+Errors  Files
+     2  src/components/examples/CachedSongSearch.vue[90m:207[0m
+     1  src/components/LoggingDemo.vue[90m:288[0m
+     2  src/composables/useCache.ts[90m:280[0m
+     1  src/main.ts[90m:53[0m
+     7  src/plugins/logger.ts[90m:35[0m
+     2  src/services/audio-capture.ts[90m:60[0m
+     3  src/services/cache/index.ts[90m:45[0m
+     1  src/services/cache/providers/hybrid-cache.ts[90m:242[0m
+     2  src/services/cache/providers/indexeddb-cache.ts[90m:105[0m
+     2  src/services/cache/sw-manager.ts[90m:281[0m
+     1  src/services/cached-api.ts[90m:165[0m
+     1  src/services/index.ts[90m:6[0m
+     4  src/types/index.ts[90m:100[0m

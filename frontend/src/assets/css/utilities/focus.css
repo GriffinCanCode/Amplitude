@@ -1,0 +1,5 @@
+/* Focus utilities */
+.focus-ring:focus {
+  outline: none;
+  box-shadow: 0 0 0 2px oklch(1 0 0), 0 0 0 4px oklch(0.55 0.02 240);
+}

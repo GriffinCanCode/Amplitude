@@ -1,0 +1,50 @@
+> tsx watch src/index.ts --dry-run
+
+✅ Database initialized
+{"level":30,"time":1754541951702,"pid":6945,"hostname":"Griffins-MacBook-Pro.local","msg":"Server listening at http://0.0.0.0:3000"}
+🚀 Server running on http://localhost:3000
+🔌 WebSocket available at ws://localhost:3000/ws
+[90m9:45:52 PM[39m [96m[tsx][39m [95mchange[39m in [92m./src/index.ts[39m [33mRestarting...[39m
+c✅ Database initialized
+{"level":30,"time":1754541952781,"pid":6970,"hostname":"Griffins-MacBook-Pro.local","msg":"Server listening at http://0.0.0.0:3000"}
+🚀 Server running on http://localhost:3000
+🔌 WebSocket available at ws://localhost:3000/ws
+[90m9:45:57 PM[39m [96m[tsx][39m [95mchange[39m in [92m./src/index.ts[39m [33mRestarting...[39m
+c✅ Database initialized
+{"level":30,"time":1754541957617,"pid":7033,"hostname":"Griffins-MacBook-Pro.local","msg":"Server listening at http://0.0.0.0:3000"}
+🚀 Server running on http://localhost:3000
+🔌 WebSocket available at ws://localhost:3000/ws
+[90m9:46:05 PM[39m [96m[tsx][39m [95mchange[39m in [92m./src/index.ts[39m [33mRestarting...[39m
+c✅ Database initialized
+{"level":30,"time":1754541965985,"pid":7309,"hostname":"Griffins-MacBook-Pro.local","msg":"Server listening at http://0.0.0.0:3000"}
+🚀 Server running on http://localhost:3000
+🔌 WebSocket available at ws://localhost:3000/ws
+[90m9:47:05 PM[39m [96m[tsx][39m [95mchange[39m in [92m./src/index.ts[39m [33mRestarting...[39m
+c✅ Database initialized
+{"level":30,"time":1754542025843,"pid":7850,"hostname":"Griffins-MacBook-Pro.local","msg":"Server listening at http://0.0.0.0:3000"}
+🚀 Server running on http://localhost:3000
+🔌 WebSocket available at ws://localhost:3000/ws
+[90m9:47:11 PM[39m [96m[tsx][39m [95mchange[39m in [92m./src/index.ts[39m [33mRestarting...[39m
+c/Users/griffinstrier/projects/Amplitude/backend/src/services/audio-processing.ts:1
+import { FFT } from 'fftjs';
+         ^
+
+SyntaxError: The requested module 'fftjs' does not provide an export named 'FFT'
+[90m    at #_instantiate (node:internal/modules/esm/module_job:248:21)[39m
+[90m    at async ModuleJob.run (node:internal/modules/esm/module_job:350:5)[39m
+[90m    at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:665:26)[39m
+[90m    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:99:5)[39m
+
+Node.js v24.2.0
+[90m9:47:16 PM[39m [96m[tsx][39m [95mchange[39m in [92m./src/index.ts[39m [33mRerunning...[39m
+c/Users/griffinstrier/projects/Amplitude/backend/src/services/audio-processing.ts:1
+import { FFT } from 'fftjs';
+         ^
+
+SyntaxError: The requested module 'fftjs' does not provide an export named 'FFT'
+[90m    at #_instantiate (node:internal/modules/esm/module_job:248:21)[39m
+[90m    at async ModuleJob.run (node:internal/modules/esm/module_job:350:5)[39m
+[90m    at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:665:26)[39m
+[90m    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:99:5)[39m
+
+Node.js v24.2.0

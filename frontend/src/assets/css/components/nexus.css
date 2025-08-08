@@ -1,0 +1,319 @@
+/**
+ * Nexus Sound Machine Styles
+ * Custom CSS for 3D drag-and-drop sound manipulation interface
+ * Using pure CSS with OKLCH colors and Tailwind v4.1 best practices
+ */
+
+:root {
+  --nexus-bg-start: oklch(0.25 0.08 250);
+  --nexus-bg-mid: oklch(0.20 0.12 280);
+  --nexus-bg-end: oklch(0.18 0.15 220);
+  --nexus-text-primary: oklch(1.0 0.0 0);
+  --nexus-text-secondary: oklch(0.8 0.0 0);
+  --nexus-text-muted: oklch(0.6 0.0 0);
+  --nexus-border-light: oklch(1.0 0.0 0 / 0.2);
+  --nexus-border-active: oklch(1.0 0.0 0 / 0.6);
+  --nexus-glass-bg: oklch(0.0 0.0 0 / 0.3);
+  --nexus-glass-border: oklch(1.0 0.0 0 / 0.2);
+  --nexus-shadow-soft: oklch(0.0 0.0 0 / 0.2);
+  --nexus-shadow-strong: oklch(0.0 0.0 0 / 0.4);
+  --nexus-glow-purple: oklch(0.65 0.25 300);
+  --nexus-glow-pink: oklch(0.70 0.25 350);
+}
+
+/* Main Nexus Container */
+.nexus-container {
+  width: 100%;
+  height: 100vh;
+  background: linear-gradient(135deg, var(--nexus-bg-start), var(--nexus-bg-mid), var(--nexus-bg-end));
+  overflow: hidden;
+  position: relative;
+  perspective: 1000px;
+  perspective-origin: center center;
+}
+
+/* 3D Playground Area */
+.nexus-playground {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  transform-style: preserve-3d;
+  transition: transform 0.3s ease-out;
+}
+
+.nexus-playground.rotating {
+  animation: nexus-rotate 20s linear infinite;
+}
+
+@keyframes nexus-rotate {
+  from { transform: rotateY(0deg); }
+  to { transform: rotateY(360deg); }
+}
+
+/* Note: Sound Block and Drag Area styles are now in their dedicated CSS files */
+/* /assets/css/components/music/sound-block.css */
+/* /assets/css/components/music/drag-area.css */
+
+/* Audio Visualization */
+.audio-visualizer {
+  position: absolute;
+  bottom: 16px;
+  left: 16px;
+  right: 16px;
+  height: 64px;
+  background: var(--nexus-glass-bg);
+  border-radius: 12px;
+  backdrop-filter: blur(8px);
+  border: 1px solid var(--nexus-glass-border);
+}
+
+.visualizer-bars {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  height: 100%;
+  padding: 0 16px;
+  gap: 4px;
+}
+
+.visualizer-bar {
+  background: linear-gradient(to top, var(--nexus-glow-purple), var(--nexus-glow-pink));
+  border-radius: 2px 2px 0 0;
+  width: 3px;
+  min-height: 2px;
+  will-change: height, background-color;
+  transition: none; /* Let animejs handle all transitions */
+}
+
+/* Control Panel */
+.nexus-controls {
+  position: absolute;
+  top: 16px;
+  left: 16px;
+  right: 16px;
+  z-index: 10;
+  background: var(--nexus-glass-bg);
+  backdrop-filter: blur(8px);
+  border-radius: 12px;
+  border: 1px solid var(--nexus-glass-border);
+  padding: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  will-change: transform, opacity;
+}
+
+.control-button {
+  padding: 8px 16px;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 14px;
+  background: oklch(1.0 0.0 0 / 0.2);
+  color: var(--nexus-text-primary);
+  border: 1px solid var(--nexus-border-light);
+  transition: all 0.2s ease;
+  cursor: pointer;
+}
+
+.control-button:hover {
+  background: oklch(1.0 0.0 0 / 0.3);
+  transform: scale(1.05);
+}
+
+.control-button:active {
+  transform: scale(0.95);
+}
+
+.control-button.primary {
+  background: var(--nexus-glow-purple);
+  border-color: oklch(0.65 0.25 300 / 0.8);
+}
+
+.control-button.primary:hover {
+  background: oklch(0.70 0.25 300);
+}
+
+.control-button.danger {
+  background: oklch(0.60 0.25 15);
+  border-color: oklch(0.60 0.25 15 / 0.8);
+}
+
+.control-button.danger:hover {
+  background: oklch(0.65 0.25 15);
+}
+
+/* Volume and Effects Controls */
+.volume-control {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.volume-slider {
+  width: 96px;
+  height: 8px;
+  background: oklch(1.0 0.0 0 / 0.2);
+  border-radius: 9999px;
+  appearance: none;
+  cursor: pointer;
+}
+
+.volume-slider::-webkit-slider-thumb {
+  appearance: none;
+  width: 16px;
+  height: 16px;
+  background: var(--nexus-text-primary);
+  border-radius: 50%;
+  cursor: pointer;
+  box-shadow: 0 4px 12px var(--nexus-shadow-soft);
+  transition: transform 0.2s ease;
+}
+
+.volume-slider::-webkit-slider-thumb:hover {
+  transform: scale(1.1);
+}
+
+/* Loading and Error States */
+.nexus-loading {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: oklch(0.0 0.0 0 / 0.5);
+  backdrop-filter: blur(8px);
+  z-index: 50;
+}
+
+.loading-spinner {
+  width: 64px;
+  height: 64px;
+  border: 4px solid var(--nexus-glow-purple);
+  border-top-color: transparent;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.nexus-error {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: oklch(0.30 0.15 15 / 0.5);
+  backdrop-filter: blur(8px);
+  z-index: 50;
+  color: var(--nexus-text-primary);
+  text-align: center;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .nexus-controls {
+    flex-direction: column;
+    gap: 8px;
+  }
+  
+  .audio-visualizer {
+    height: 48px;
+  }
+  
+  .control-button {
+    font-size: 12px;
+    padding: 6px 12px;
+  }
+}
+
+/* Animation Utilities */
+.animate-float {
+  animation: float 4s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%, 100% { 
+    transform: translateY(0px) translateZ(0px); 
+  }
+  50% { 
+    transform: translateY(-8px) translateZ(4px); 
+  }
+}
+
+.animate-glow {
+  animation: glow 2s ease-in-out infinite alternate;
+}
+
+@keyframes glow {
+  from { 
+    filter: drop-shadow(0 0 5px currentColor); 
+  }
+  to { 
+    filter: drop-shadow(0 0 20px currentColor); 
+  }
+}
+
+/* Particle Effects */
+.particle {
+  position: absolute;
+  width: 8px;
+  height: 8px;
+  background: oklch(1.0 0.0 0 / 0.6);
+  border-radius: 50%;
+  pointer-events: none;
+  animation: particle-float 2s ease-out forwards;
+}
+
+@keyframes particle-float {
+  0% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-100px) scale(0);
+  }
+}
+
+/* Enhanced Animation Classes for animejs */
+.sound-wave {
+  position: absolute;
+  border-radius: 50%;
+  pointer-events: none;
+  opacity: 0.6;
+  transform: scale(0);
+}
+
+.success-particle {
+  position: fixed;
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 1000;
+}
+
+/* Staggered entrance animations */
+@keyframes nexus-entrance {
+  0% {
+    opacity: 0;
+    transform: scale(0) rotateY(180deg) translateZ(-100px);
+  }
+  50% {
+    opacity: 0.5;
+    transform: scale(0.7) rotateY(90deg) translateZ(-50px);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) rotateY(0deg) translateZ(0px);
+  }
+}
+
+/* Performance optimizations for animations */
+.nexus-playground * {
+  backface-visibility: hidden;
+  perspective: 1000px;
+}

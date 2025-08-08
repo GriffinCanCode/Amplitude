@@ -1,0 +1,17 @@
+@import 'tailwindcss/base';
+@import 'tailwindcss/components';
+@import 'tailwindcss/utilities';
+
+/* Import modular CSS structure */
+@import './css/base/index.css';
+
+/* Import view-specific styles */
+@import './css/views/index.css';
+
+@layer components {
+  @import './css/components/index.css';
+}
+
+@layer utilities {
+  @import './css/utilities/index.css';
+}

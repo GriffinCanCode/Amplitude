@@ -1,0 +1,39 @@
+/* Fretboard visualization */
+.fretboard {
+  background-color: oklch(0.98 0.02 80);
+  border: 1px solid oklch(0.88 0.06 65);
+  border-radius: 0.5rem;
+  padding: 1rem;
+}
+
+.fretboard .string-line {
+  stroke: oklch(0.40 0.01 240);
+  stroke-width: 1;
+  fill: none;
+}
+
+.fretboard .fret-line {
+  stroke: oklch(0.65 0.01 240);
+  stroke-width: 1;
+  fill: none;
+}
+
+.fretboard .highlight {
+  fill: oklch(0.45 0.02 240);
+  opacity: 0.75;
+}
+
+.fretboard .current-highlight {
+  fill: oklch(0.55 0.15 160);
+  opacity: 0.9;
+  animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+@keyframes pulse {
+  0%, 100% {
+    opacity: 0.9;
+  }
+  50% {
+    opacity: 0.5;
+  }
+}

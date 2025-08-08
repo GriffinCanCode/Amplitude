@@ -1,0 +1,32 @@
+{
+  "run": {
+    "command": "nx run-many --target=dev --projects=backend,frontend --parallel",
+    "startTime": "2025-08-07T05:36:14.000Z",
+    "endTime": "2025-08-07T05:43:17.402Z",
+    "inner": false
+  },
+  "tasks": [
+    {
+      "taskId": "frontend:dev",
+      "target": "dev",
+      "projectName": "frontend",
+      "hash": "2707664208809913991",
+      "startTime": "2025-08-07T05:36:14.033Z",
+      "endTime": "2025-08-07T05:38:14.987Z",
+      "params": "",
+      "cacheStatus": "cache-miss",
+      "status": 0
+    },
+    {
+      "taskId": "backend:dev",
+      "target": "dev",
+      "projectName": "backend",
+      "hash": "12001688546352581154",
+      "startTime": "2025-08-07T05:36:14.033Z",
+      "endTime": "2025-08-07T05:43:17.401Z",
+      "params": "",
+      "cacheStatus": "cache-miss",
+      "status": 1
+    }
+  ]
+}

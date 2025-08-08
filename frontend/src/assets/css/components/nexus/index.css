@@ -1,0 +1,8 @@
+/**
+ * Nexus Component Styles
+ * CSS for the Nexus Sound Machine components with advanced visual effects
+ */
+
+@import './sound-block.css';
+@import './drag-area.css';
+@import './visual-effects.css';

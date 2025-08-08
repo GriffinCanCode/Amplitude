@@ -1,0 +1,634 @@
+{
+  "version": "6.0",
+  "nxVersion": "21.3.11",
+  "pathMappings": {},
+  "nxJsonPlugins": [],
+  "fileMap": {
+    "nonProjectFiles": [
+      {
+        "file": "package.json",
+        "hash": "9063480114332462087"
+      },
+      {
+        "file": "plan.md",
+        "hash": "4096338719602139552"
+      },
+      {
+        "file": "package-lock.json",
+        "hash": "6831685543300200494"
+      },
+      {
+        "file": "API_CONSISTENCY_REPORT.md",
+        "hash": "16707100837807956800"
+      },
+      {
+        "file": ".gitignore",
+        "hash": "15389693863107322017"
+      },
+      {
+        "file": "README.md",
+        "hash": "10502591917219686425"
+      },
+      {
+        "file": "nx.json",
+        "hash": "1955546492249225069"
+      }
+    ],
+    "projectFileMap": {
+      "frontend": [
+        {
+          "file": "frontend/index.html",
+          "hash": "6880501732322850851"
+        },
+        {
+          "file": "frontend/package.json",
+          "hash": "1391579134857865364",
+          "deps": [
+            "npm:@types/node",
+            "npm:@vitejs/plugin-vue",
+            "npm:@vue/eslint-config-typescript",
+            "npm:eslint",
+            "npm:eslint-plugin-vue",
+            "npm:typescript",
+            "npm:vite",
+            "npm:vue-tsc",
+            "npm:tailwindcss",
+            "npm:autoprefixer",
+            "npm:postcss",
+            "npm:@tailwindcss/forms",
+            "npm:@tailwindcss/typography",
+            "npm:vitest",
+            "npm:@vue/test-utils",
+            "npm:jsdom",
+            "npm:vue",
+            "npm:vue-router",
+            "npm:pinia",
+            "npm:@vueuse/core",
+            "npm:axios",
+            "npm:zod",
+            "npm:socket.io-client",
+            "npm:@mediapipe/hands",
+            "npm:@mediapipe/camera_utils",
+            "npm:@mediapipe/drawing_utils"
+          ]
+        },
+        {
+          "file": "frontend/postcss.config.js",
+          "hash": "1886002347757770194"
+        },
+        {
+          "file": "frontend/project.json",
+          "hash": "15811448575109042110"
+        },
+        {
+          "file": "frontend/public/favicon.svg",
+          "hash": "11636706636202938321"
+        },
+        {
+          "file": "frontend/public/sw.js",
+          "hash": "6727549662479147402"
+        },
+        {
+          "file": "frontend/src/App.vue",
+          "hash": "14887006305828667902"
+        },
+        {
+          "file": "frontend/src/assets/css/base/fonts.css",
+          "hash": "12764708010311495027"
+        },
+        {
+          "file": "frontend/src/assets/css/base/index.css",
+          "hash": "9638378475367271370"
+        },
+        {
+          "file": "frontend/src/assets/css/base/reset.css",
+          "hash": "4394738468529308696"
+        },
+        {
+          "file": "frontend/src/assets/css/base/scrollbar.css",
+          "hash": "11552821458098868046"
+        },
+        {
+          "file": "frontend/src/assets/css/components/badges.css",
+          "hash": "13022933209682122310"
+        },
+        {
+          "file": "frontend/src/assets/css/components/buttons.css",
+          "hash": "7129324271568641420"
+        },
+        {
+          "file": "frontend/src/assets/css/components/cards.css",
+          "hash": "13035602696361766547"
+        },
+        {
+          "file": "frontend/src/assets/css/components/index.css",
+          "hash": "5386408931967035154"
+        },
+        {
+          "file": "frontend/src/assets/css/components/inputs.css",
+          "hash": "12474902432777380276"
+        },
+        {
+          "file": "frontend/src/assets/css/components/loaders.css",
+          "hash": "8319936800364997953"
+        },
+        {
+          "file": "frontend/src/assets/css/components/music/chord-diagram.css",
+          "hash": "8259103057145423816"
+        },
+        {
+          "file": "frontend/src/assets/css/components/music/difficulty.css",
+          "hash": "16717516293457921656"
+        },
+        {
+          "file": "frontend/src/assets/css/components/music/fretboard.css",
+          "hash": "10609952712871328522"
+        },
+        {
+          "file": "frontend/src/assets/css/components/music/index.css",
+          "hash": "6608261102140055810"
+        },
+        {
+          "file": "frontend/src/assets/css/components/music/practice-feedback.css",
+          "hash": "16822479385862579604"
+        },
+        {
+          "file": "frontend/src/assets/css/components/music/tuner.css",
+          "hash": "15455155105365468025"
+        },
+        {
+          "file": "frontend/src/assets/css/index.css",
+          "hash": "13121617624410087956"
+        },
+        {
+          "file": "frontend/src/assets/css/utilities/animations.css",
+          "hash": "5493562152907700095"
+        },
+        {
+          "file": "frontend/src/assets/css/utilities/effects.css",
+          "hash": "11051621176539205998"
+        },
+        {
+          "file": "frontend/src/assets/css/utilities/focus.css",
+          "hash": "281061180612127646"
+        },
+        {
+          "file": "frontend/src/assets/css/utilities/gradients.css",
+          "hash": "9363720080259282753"
+        },
+        {
+          "file": "frontend/src/assets/css/utilities/index.css",
+          "hash": "5153252859796776298"
+        },
+        {
+          "file": "frontend/src/assets/css/utilities/safe-area.css",
+          "hash": "2908372937036810958"
+        },
+        {
+          "file": "frontend/src/assets/css/utilities/text.css",
+          "hash": "13166418820537788925"
+        },
+        {
+          "file": "frontend/src/assets/css/views/index.css",
+          "hash": "8762919915314174098"
+        },
+        {
+          "file": "frontend/src/assets/index.ts",
+          "hash": "9268185951157730268"
+        },
+        {
+          "file": "frontend/src/assets/main.css",
+          "hash": "10897517669351039297"
+        },
+        {
+          "file": "frontend/src/components/ErrorBoundary.vue",
+          "hash": "18289750568463264204"
+        },
+        {
+          "file": "frontend/src/components/LoggingDemo.vue",
+          "hash": "3856712119733312739"
+        },
+        {
+          "file": "frontend/src/components/PracticeMode/CameraView.vue",
+          "hash": "15313194496105324940"
+        },
+        {
+          "file": "frontend/src/components/PracticeMode/FeedbackDisplay.vue",
+          "hash": "13344597110268212874"
+        },
+        {
+          "file": "frontend/src/components/PracticeMode/PracticeControls.vue",
+          "hash": "17051689175577256477"
+        },
+        {
+          "file": "frontend/src/components/PracticeMode/index.ts",
+          "hash": "16559147885416718435"
+        },
+        {
+          "file": "frontend/src/components/examples/CachedSongSearch.vue",
+          "hash": "7868261752327252642"
+        },
+        {
+          "file": "frontend/src/components/examples/index.ts",
+          "hash": "16613510471122126507"
+        },
+        {
+          "file": "frontend/src/components/index.ts",
+          "hash": "13544117637075692875"
+        },
+        {
+          "file": "frontend/src/composables/index.ts",
+          "hash": "3560581303175366127"
+        },
+        {
+          "file": "frontend/src/composables/useAuthLogging.ts",
+          "hash": "8936532159494242198"
+        },
+        {
+          "file": "frontend/src/composables/useCache.ts",
+          "hash": "4946010939699622451"
+        },
+        {
+          "file": "frontend/src/composables/useLogging.ts",
+          "hash": "15265140902465893520"
+        },
+        {
+          "file": "frontend/src/config/api.ts",
+          "hash": "10303291036348128368"
+        },
+        {
+          "file": "frontend/src/config/index.ts",
+          "hash": "5258971831519456474"
+        },
+        {
+          "file": "frontend/src/config/logging.ts",
+          "hash": "13471443332717473167"
+        },
+        {
+          "file": "frontend/src/docs/LOGGING.md",
+          "hash": "378304396792848608"
+        },
+        {
+          "file": "frontend/src/main.ts",
+          "hash": "5941247083352154830"
+        },
+        {
+          "file": "frontend/src/plugins/index.ts",
+          "hash": "3063788902285638227"
+        },
+        {
+          "file": "frontend/src/plugins/logger.ts",
+          "hash": "4446710937958011077"
+        },
+        {
+          "file": "frontend/src/router/index.ts",
+          "hash": "11304434790477862761"
+        },
+        {
+          "file": "frontend/src/services/api.ts",
+          "hash": "12508712600504633281"
+        },
+        {
+          "file": "frontend/src/services/audio-capture.ts",
+          "hash": "17367577426951578682"
+        },
+        {
+          "file": "frontend/src/services/cache/README.md",
+          "hash": "7843849004544344668"
+        },
+        {
+          "file": "frontend/src/services/cache/api-cache.ts",
+          "hash": "9764106649440081417"
+        },
+        {
+          "file": "frontend/src/services/cache/cache-manager.ts",
+          "hash": "15971708697062275169"
+        },
+        {
+          "file": "frontend/src/services/cache/cache-monitor.ts",
+          "hash": "16566495534427596252"
+        },
+        {
+          "file": "frontend/src/services/cache/index.ts",
+          "hash": "8853695352682542537"
+        },
+        {
+          "file": "frontend/src/services/cache/media-cache.ts",
+          "hash": "11197621960214108936"
+        },
+        {
+          "file": "frontend/src/services/cache/practice-cache.ts",
+          "hash": "6927019868981459432"
+        },
+        {
+          "file": "frontend/src/services/cache/providers/hybrid-cache.ts",
+          "hash": "1420620088307297642"
+        },
+        {
+          "file": "frontend/src/services/cache/providers/index.ts",
+          "hash": "5625148509474298025"
+        },
+        {
+          "file": "frontend/src/services/cache/providers/indexeddb-cache.ts",
+          "hash": "16057354433735842827"
+        },
+        {
+          "file": "frontend/src/services/cache/providers/memory-cache.ts",
+          "hash": "11338921420836794493"
+        },
+        {
+          "file": "frontend/src/services/cache/providers/storage-cache.ts",
+          "hash": "14941282378579066122"
+        },
+        {
+          "file": "frontend/src/services/cache/sw-manager.ts",
+          "hash": "11670504769966941717"
+        },
+        {
+          "file": "frontend/src/services/cache/types.ts",
+          "hash": "1888909640652610037"
+        },
+        {
+          "file": "frontend/src/services/cached-api.ts",
+          "hash": "14751840086350703346"
+        },
+        {
+          "file": "frontend/src/services/index.ts",
+          "hash": "5418355203862077854"
+        },
+        {
+          "file": "frontend/src/services/logger.ts",
+          "hash": "8621752841079646094"
+        },
+        {
+          "file": "frontend/src/services/mediapipe.ts",
+          "hash": "6342778807690496016"
+        },
+        {
+          "file": "frontend/src/services/tuning-websocket.ts",
+          "hash": "11964284812307442725"
+        },
+        {
+          "file": "frontend/src/stores/app.ts",
+          "hash": "405040218998532206"
+        },
+        {
+          "file": "frontend/src/stores/index.ts",
+          "hash": "8288112275355015534"
+        },
+        {
+          "file": "frontend/src/stores/practice.ts",
+          "hash": "1185197410610162766"
+        },
+        {
+          "file": "frontend/src/types/api.ts",
+          "hash": "11190282097566691569"
+        },
+        {
+          "file": "frontend/src/types/index.ts",
+          "hash": "5478924688086380775"
+        },
+        {
+          "file": "frontend/src/utils/api-logger.ts",
+          "hash": "2613471638331711239"
+        },
+        {
+          "file": "frontend/src/utils/constants.ts",
+          "hash": "1175141503688311196"
+        },
+        {
+          "file": "frontend/src/utils/index.ts",
+          "hash": "3764022872795927744"
+        },
+        {
+          "file": "frontend/src/utils/mediapipe-test.ts",
+          "hash": "11302748439727058792"
+        },
+        {
+          "file": "frontend/src/views/AboutView.vue",
+          "hash": "14330456185727561376"
+        },
+        {
+          "file": "frontend/src/views/HomeView.vue",
+          "hash": "1846388548111527835"
+        },
+        {
+          "file": "frontend/src/views/NotFoundView.vue",
+          "hash": "9630360507718982030"
+        },
+        {
+          "file": "frontend/src/views/PracticeView.vue",
+          "hash": "6102334020918031230"
+        },
+        {
+          "file": "frontend/src/views/ProgressionDetailView.vue",
+          "hash": "16630027412633980454"
+        },
+        {
+          "file": "frontend/src/views/ProgressionsView.vue",
+          "hash": "1442202880486197601"
+        },
+        {
+          "file": "frontend/src/views/SearchView.vue",
+          "hash": "11169175083921753543"
+        },
+        {
+          "file": "frontend/src/views/SettingsView.vue",
+          "hash": "13685550275684758507"
+        },
+        {
+          "file": "frontend/src/views/SongDetailView.vue",
+          "hash": "6144365446755350754"
+        },
+        {
+          "file": "frontend/src/views/TunerView.vue",
+          "hash": "18296283130429306280"
+        },
+        {
+          "file": "frontend/src/views/index.ts",
+          "hash": "11723139561190979685"
+        },
+        {
+          "file": "frontend/src/vite-env.d.ts",
+          "hash": "14267515446403402639"
+        },
+        {
+          "file": "frontend/tailwind.config.js",
+          "hash": "5766094239681156939"
+        },
+        {
+          "file": "frontend/tsconfig.json",
+          "hash": "16986605847226147122"
+        },
+        {
+          "file": "frontend/vite.config.ts",
+          "hash": "4935015564209749436"
+        }
+      ],
+      "backend": [
+        {
+          "file": "backend/CACHING.md",
+          "hash": "8382791935781754286"
+        },
+        {
+          "file": "backend/LOGGING.md",
+          "hash": "15627875548905675737"
+        },
+        {
+          "file": "backend/eslint.config.js",
+          "hash": "9267847426236965816"
+        },
+        {
+          "file": "backend/package.json",
+          "hash": "17295868245828216070",
+          "deps": [
+            "npm:@types/node@22.17.0",
+            "npm:@types/ws",
+            "npm:@typescript-eslint/eslint-plugin",
+            "npm:@typescript-eslint/parser",
+            "npm:@vitest/coverage-v8",
+            "npm:eslint",
+            "npm:tsc-alias",
+            "npm:tsx",
+            "npm:typescript",
+            "npm:vitest",
+            "npm:@fastify/cors",
+            "npm:@fastify/multipart",
+            "npm:@fastify/static",
+            "npm:@fastify/websocket",
+            "npm:@types/pino-http",
+            "npm:axios",
+            "npm:cheerio",
+            "npm:fastify",
+            "npm:fftjs",
+            "npm:ioredis",
+            "npm:ml-matrix",
+            "npm:p-queue",
+            "npm:pino",
+            "npm:pino-http",
+            "npm:pino-pretty",
+            "npm:sharp",
+            "npm:sqlite3",
+            "npm:zod"
+          ]
+        },
+        {
+          "file": "backend/project.json",
+          "hash": "12441913932636722881"
+        },
+        {
+          "file": "backend/src/cache/cache-config.ts",
+          "hash": "13405036519283626117"
+        },
+        {
+          "file": "backend/src/cache/cache-manager.ts",
+          "hash": "9570166757147817531"
+        },
+        {
+          "file": "backend/src/cache/index.ts",
+          "hash": "5815143718855564501"
+        },
+        {
+          "file": "backend/src/cache/invalidation.ts",
+          "hash": "3337852016053799030"
+        },
+        {
+          "file": "backend/src/cache/middleware.ts",
+          "hash": "8245455573554031302"
+        },
+        {
+          "file": "backend/src/cache/redis-client.ts",
+          "hash": "4958007382445157968"
+        },
+        {
+          "file": "backend/src/cache/service-cache.ts",
+          "hash": "16166503954038874656"
+        },
+        {
+          "file": "backend/src/cache/strategies.ts",
+          "hash": "10379107233108966791"
+        },
+        {
+          "file": "backend/src/cache/test-integration.ts",
+          "hash": "7038652169812007722"
+        },
+        {
+          "file": "backend/src/cache/types.ts",
+          "hash": "2766707596903644290"
+        },
+        {
+          "file": "backend/src/config/constants.ts",
+          "hash": "2095877158127737127"
+        },
+        {
+          "file": "backend/src/config/database.ts",
+          "hash": "10029123251832312383"
+        },
+        {
+          "file": "backend/src/config/index.ts",
+          "hash": "1134773230075534549"
+        },
+        {
+          "file": "backend/src/config/logger.ts",
+          "hash": "15599602977729548656"
+        },
+        {
+          "file": "backend/src/controllers/cacheController.ts",
+          "hash": "14506553269994580284"
+        },
+        {
+          "file": "backend/src/controllers/index.ts",
+          "hash": "9043338047229166391"
+        },
+        {
+          "file": "backend/src/controllers/searchController.ts",
+          "hash": "7707200138937498507"
+        },
+        {
+          "file": "backend/src/controllers/tuning.ts",
+          "hash": "9187677354208284723"
+        },
+        {
+          "file": "backend/src/index.ts",
+          "hash": "10986345336489779482"
+        },
+        {
+          "file": "backend/src/middleware/index.ts",
+          "hash": "90983913109281055"
+        },
+        {
+          "file": "backend/src/middleware/logging.ts",
+          "hash": "13359577604823176425"
+        },
+        {
+          "file": "backend/src/services/audio-processing.ts",
+          "hash": "11743921938575341972"
+        },
+        {
+          "file": "backend/src/services/index.ts",
+          "hash": "10372958445732623316"
+        },
+        {
+          "file": "backend/src/services/songSearchService.ts",
+          "hash": "11699088503472418030"
+        },
+        {
+          "file": "backend/src/types/fftjs.d.ts",
+          "hash": "5908173273347500150"
+        },
+        {
+          "file": "backend/src/types/index.ts",
+          "hash": "2839160703741564223"
+        },
+        {
+          "file": "backend/src/utils/index.ts",
+          "hash": "15921116755565365226"
+        },
+        {
+          "file": "backend/tsconfig.json",
+          "hash": "10140776985471325288"
+        }
+      ]
+    }
+  }
+}

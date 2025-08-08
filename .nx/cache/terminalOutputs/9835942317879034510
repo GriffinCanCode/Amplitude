@@ -1,0 +1,59 @@
+> tsx watch src/index.ts
+
+[32mINFO[39m [05:30:28 UTC]: [36mRedis subscriber connected[39m
+    [35mservice[39m: "amplitude-backend"
+    [35mversion[39m: "1.0.0"
+    [35mcontext[39m: "cache"
+    [35mcomponent[39m: "RedisClient"
+[32mINFO[39m [05:30:28 UTC]: [36mDatabase initialized successfully[39m
+    [35mservice[39m: "amplitude-backend"
+    [35mversion[39m: "1.0.0"
+[31mERROR[39m [05:30:28 UTC]: [36mFailed to connect to Redis[39m
+    [35mservice[39m: "amplitude-backend"
+    [35mversion[39m: "1.0.0"
+    [35mcontext[39m: "cache"
+    [35mcomponent[39m: "RedisClient"
+    err: {
+      "type": "Error",
+      "message": "Redis is already connecting/connected",
+      "stack":
+          Error: Redis is already connecting/connected
+              at /Users/griffinstrier/projects/Amplitude/node_modules/ioredis/built/Redis.js:108:24
+              at new Promise (<anonymous>)
+              at EventEmitter.connect (/Users/griffinstrier/projects/Amplitude/node_modules/ioredis/built/Redis.js:104:25)
+              at RedisClient.connect (/Users/griffinstrier/projects/Amplitude/backend/src/cache/redis-client.ts:91:25)
+              at initializeCache (/Users/griffinstrier/projects/Amplitude/backend/src/cache/index.ts:35:31)
+              at async start (/Users/griffinstrier/projects/Amplitude/backend/src/index.ts:26:5)
+    }
+[31mERROR[39m [05:30:28 UTC]: [36mFailed to initialize cache system[39m
+    [35mservice[39m: "amplitude-backend"
+    [35mversion[39m: "1.0.0"
+    [35mcontext[39m: "cache"
+    [35mcomponent[39m: "CacheSystem"
+    err: {
+      "type": "Error",
+      "message": "Redis is already connecting/connected",
+      "stack":
+          Error: Redis is already connecting/connected
+              at /Users/griffinstrier/projects/Amplitude/node_modules/ioredis/built/Redis.js:108:24
+              at new Promise (<anonymous>)
+              at EventEmitter.connect (/Users/griffinstrier/projects/Amplitude/node_modules/ioredis/built/Redis.js:104:25)
+              at RedisClient.connect (/Users/griffinstrier/projects/Amplitude/backend/src/cache/redis-client.ts:91:25)
+              at initializeCache (/Users/griffinstrier/projects/Amplitude/backend/src/cache/index.ts:35:31)
+              at async start (/Users/griffinstrier/projects/Amplitude/backend/src/index.ts:26:5)
+    }
+[41mFATAL[49m [05:30:28 UTC]: [36mFailed to start server[39m
+    [35mservice[39m: "amplitude-backend"
+    [35mversion[39m: "1.0.0"
+    err: {
+      "type": "Error",
+      "message": "Redis is already connecting/connected",
+      "stack":
+          Error: Redis is already connecting/connected
+              at /Users/griffinstrier/projects/Amplitude/node_modules/ioredis/built/Redis.js:108:24
+              at new Promise (<anonymous>)
+              at EventEmitter.connect (/Users/griffinstrier/projects/Amplitude/node_modules/ioredis/built/Redis.js:104:25)
+              at RedisClient.connect (/Users/griffinstrier/projects/Amplitude/backend/src/cache/redis-client.ts:91:25)
+              at initializeCache (/Users/griffinstrier/projects/Amplitude/backend/src/cache/index.ts:35:31)
+              at async start (/Users/griffinstrier/projects/Amplitude/backend/src/index.ts:26:5)
+    }

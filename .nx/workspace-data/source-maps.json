@@ -1,0 +1,426 @@
+{
+  "backend": {
+    "root": [
+      "backend/project.json",
+      "nx/core/project-json"
+    ],
+    "name": [
+      "backend/project.json",
+      "nx/core/project-json"
+    ],
+    "tags": [
+      "backend/package.json",
+      "nx/core/package-json"
+    ],
+    "tags.npm:public": [
+      "backend/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.targetGroups": [
+      "backend/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.description": [
+      "backend/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js": [
+      "backend/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.packageName": [
+      "backend/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.packageMain": [
+      "backend/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.isInPackageManagerWorkspaces": [
+      "backend/package.json",
+      "nx/core/package-json"
+    ],
+    "targets": [
+      "backend/package.json",
+      "nx/core/package-json"
+    ],
+    "$schema": [
+      "backend/project.json",
+      "nx/core/project-json"
+    ],
+    "projectType": [
+      "backend/project.json",
+      "nx/core/project-json"
+    ],
+    "sourceRoot": [
+      "backend/project.json",
+      "nx/core/project-json"
+    ],
+    "tags.type:app": [
+      "backend/project.json",
+      "nx/core/project-json"
+    ],
+    "tags.scope:backend": [
+      "backend/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.dev": [
+      "backend/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.dev.executor": [
+      "backend/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.dev.options": [
+      "backend/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.dev.options.command": [
+      "backend/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.dev.options.cwd": [
+      "backend/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build": [
+      "backend/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.executor": [
+      "backend/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.options": [
+      "backend/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.outputs": [
+      "backend/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.options.command": [
+      "backend/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.options.cwd": [
+      "backend/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.start": [
+      "backend/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.start.executor": [
+      "backend/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.start.options": [
+      "backend/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.start.dependsOn": [
+      "backend/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.start.options.command": [
+      "backend/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.start.options.cwd": [
+      "backend/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.lint": [
+      "backend/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.lint.executor": [
+      "backend/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.lint.options": [
+      "backend/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.lint.options.command": [
+      "backend/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.lint.options.cwd": [
+      "backend/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.type-check": [
+      "backend/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.type-check.executor": [
+      "backend/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.type-check.options": [
+      "backend/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.type-check.options.command": [
+      "backend/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.type-check.options.cwd": [
+      "backend/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test": [
+      "backend/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.executor": [
+      "backend/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.options": [
+      "backend/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.options.command": [
+      "backend/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.options.cwd": [
+      "backend/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test:coverage": [
+      "backend/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test:coverage.executor": [
+      "backend/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test:coverage.options": [
+      "backend/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test:coverage.options.command": [
+      "backend/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test:coverage.options.cwd": [
+      "backend/project.json",
+      "nx/core/project-json"
+    ]
+  },
+  "frontend": {
+    "root": [
+      "frontend/project.json",
+      "nx/core/project-json"
+    ],
+    "name": [
+      "frontend/project.json",
+      "nx/core/project-json"
+    ],
+    "tags": [
+      "frontend/package.json",
+      "nx/core/package-json"
+    ],
+    "tags.npm:public": [
+      "frontend/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.targetGroups": [
+      "frontend/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.description": [
+      "frontend/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js": [
+      "frontend/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.packageName": [
+      "frontend/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.isInPackageManagerWorkspaces": [
+      "frontend/package.json",
+      "nx/core/package-json"
+    ],
+    "targets": [
+      "frontend/package.json",
+      "nx/core/package-json"
+    ],
+    "$schema": [
+      "frontend/project.json",
+      "nx/core/project-json"
+    ],
+    "projectType": [
+      "frontend/project.json",
+      "nx/core/project-json"
+    ],
+    "sourceRoot": [
+      "frontend/project.json",
+      "nx/core/project-json"
+    ],
+    "tags.type:app": [
+      "frontend/project.json",
+      "nx/core/project-json"
+    ],
+    "tags.scope:frontend": [
+      "frontend/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.dev": [
+      "frontend/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.dev.executor": [
+      "frontend/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.dev.options": [
+      "frontend/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.dev.options.command": [
+      "frontend/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.dev.options.cwd": [
+      "frontend/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build": [
+      "frontend/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.executor": [
+      "frontend/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.options": [
+      "frontend/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.outputs": [
+      "frontend/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.options.command": [
+      "frontend/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.options.cwd": [
+      "frontend/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.preview": [
+      "frontend/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.preview.executor": [
+      "frontend/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.preview.options": [
+      "frontend/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.preview.dependsOn": [
+      "frontend/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.preview.options.command": [
+      "frontend/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.preview.options.cwd": [
+      "frontend/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.lint": [
+      "frontend/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.lint.executor": [
+      "frontend/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.lint.options": [
+      "frontend/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.lint.options.command": [
+      "frontend/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.lint.options.cwd": [
+      "frontend/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.type-check": [
+      "frontend/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.type-check.executor": [
+      "frontend/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.type-check.options": [
+      "frontend/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.type-check.options.command": [
+      "frontend/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.type-check.options.cwd": [
+      "frontend/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test": [
+      "frontend/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.executor": [
+      "frontend/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.options": [
+      "frontend/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.options.command": [
+      "frontend/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.options.cwd": [
+      "frontend/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test:coverage": [
+      "frontend/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test:coverage.executor": [
+      "frontend/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test:coverage.options": [
+      "frontend/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test:coverage.options.command": [
+      "frontend/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test:coverage.options.cwd": [
+      "frontend/project.json",
+      "nx/core/project-json"
+    ]
+  }
+}

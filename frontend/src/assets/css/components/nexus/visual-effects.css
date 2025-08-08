@@ -1,0 +1,120 @@
+/**
+ * Advanced Visual Effects for Nexus Components
+ * Particle systems, dynamic lighting, and enhanced animations
+ */
+
+/* Enhanced animation states */
+.sound-block.animating {
+  animation-play-state: running;
+}
+
+.drag-area.animating {
+  animation-play-state: running;
+}
+
+/* Particle system base styles */
+.success-particle {
+  will-change: transform, opacity, scale;
+  backface-visibility: hidden;
+}
+
+.particle-circle {
+  background: radial-gradient(circle, currentColor 0%, transparent 70%);
+}
+
+.particle-star {
+  background: linear-gradient(45deg, currentColor 0%, transparent 50%);
+  filter: drop-shadow(0 0 4px currentColor);
+}
+
+.particle-diamond {
+  background: linear-gradient(135deg, currentColor 0%, transparent 50%);
+  border: 1px solid currentColor;
+}
+
+/* Sound wave ripple effects */
+.sound-wave-ripple {
+  will-change: transform, opacity;
+  backface-visibility: hidden;
+  filter: drop-shadow(0 0 4px currentColor);
+}
+
+/* Enhanced glow effects */
+.nexus-glow {
+  filter: drop-shadow(0 0 20px currentColor);
+  animation: nexus-pulse-glow 2s ease-in-out infinite;
+}
+
+@keyframes nexus-pulse-glow {
+  0%, 100% { filter: drop-shadow(0 0 10px currentColor); }
+  50% { filter: drop-shadow(0 0 30px currentColor); }
+}
+
+/* Dynamic lighting effects */
+.dynamic-lighting {
+  position: relative;
+  overflow: hidden;
+}
+
+.dynamic-lighting::before {
+  content: '';
+  position: absolute;
+  inset: -50%;
+  background: conic-gradient(from 0deg, 
+    transparent 0deg,
+    oklch(1.0 0.0 0 / 0.1) 60deg,
+    oklch(1.0 0.0 0 / 0.2) 120deg,
+    transparent 180deg,
+    oklch(1.0 0.0 0 / 0.1) 240deg,
+    oklch(1.0 0.0 0 / 0.2) 300deg,
+    transparent 360deg);
+  animation: dynamic-rotate 8s linear infinite;
+  pointer-events: none;
+}
+
+@keyframes dynamic-rotate {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+/* Advanced hover effects */
+.nexus-hover-lift {
+  transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.nexus-hover-lift:hover {
+  transform: translateY(-8px) translateZ(16px) scale(1.05);
+}
+
+/* Responsive particle density */
+@media (max-width: 768px) {
+  .success-particle {
+    animation-duration: 600ms !important;
+  }
+  
+  .sound-wave-ripple {
+    animation-duration: 800ms !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .success-particle,
+  .sound-wave-ripple,
+  .nexus-glow,
+  .dynamic-lighting::before {
+    animation: none !important;
+  }
+  
+  .nexus-hover-lift {
+    transition: none !important;
+  }
+}
+
+/* Performance optimizations */
+.sound-block,
+.drag-area,
+.success-particle,
+.sound-wave-ripple {
+  transform: translateZ(0);
+  will-change: transform;
+}

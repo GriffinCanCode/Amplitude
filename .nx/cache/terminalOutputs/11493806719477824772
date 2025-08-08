@@ -1,0 +1,599 @@
+> vue-tsc && vite build
+
+[96msrc/components/examples/CachedSongSearch.vue[0m:[93m196[0m:[93m9[0m - [91merror[0m[90m TS6133: [0m'searchData' is declared but its value is never read.
+
+[7m196[0m   data: searchData,
+[7m   [0m [91m        ~~~~~~~~~~[0m
+
+[96msrc/components/examples/CachedSongSearch.vue[0m:[93m207[0m:[93m5[0m - [91merror[0m[90m TS2322: [0mType 'ComputedRef<string>' is not assignable to type 'string'.
+
+[7m207[0m     key: computed(() => `search:${searchQuery.value.artist}:${searchQuery.value.title}`)
+[7m   [0m [91m    ~~~[0m
+
+  [96msrc/composables/useCache.ts[0m:[93m159[0m:[93m42[0m
+    [7m159[0m   cacheKey: { configKey: CacheConfigKey; key: string },
+    [7m   [0m [96m                                         ~~~[0m
+    The expected type comes from property 'key' which is declared here on type '{ configKey: "API_RESPONSES" | "SONGS" | "AUDIO_ANALYSIS" | "PRACTICE_SESSIONS" | "USER_PREFERENCES" | "MEDIA_ASSETS" | "TUNING_REFERENCE"; key: string; }'
+
+[96msrc/components/examples/CachedSongSearch.vue[0m:[93m231[0m:[93m98[0m - [91merror[0m[90m TS2345: [0mArgument of type 'unknown' is not assignable to parameter of type 'Error | undefined'.
+
+[7m231[0m     logger.error('Song search failed', { operation: 'performSearch', query: searchQuery.value }, err);
+[7m   [0m [91m                                                                                                 ~~~[0m
+
+[96msrc/components/examples/CachedSongSearch.vue[0m:[93m248[0m:[93m89[0m - [91merror[0m[90m TS2304: [0mCannot find name 'song'.
+
+[7m248[0m     logger.error('Failed to load song details', { operation: 'loadSongDetails', songId: song.id }, err);
+[7m   [0m [91m                                                                                        ~~~~[0m
+
+[96msrc/components/examples/CachedSongSearch.vue[0m:[93m248[0m:[93m100[0m - [91merror[0m[90m TS2345: [0mArgument of type 'unknown' is not assignable to parameter of type 'Error | undefined'.
+
+[7m248[0m     logger.error('Failed to load song details', { operation: 'loadSongDetails', songId: song.id }, err);
+[7m   [0m [91m                                                                                                   ~~~[0m
+
+[96msrc/components/examples/CachedSongSearch.vue[0m:[93m269[0m:[93m85[0m - [91merror[0m[90m TS2345: [0mArgument of type 'unknown' is not assignable to parameter of type 'Error | undefined'.
+
+[7m269[0m     logger.error('Failed to load popular songs', { operation: 'loadPopularSongs' }, err);
+[7m   [0m [91m                                                                                    ~~~[0m
+
+[96msrc/components/LoggingDemo.vue[0m:[93m196[0m:[93m11[0m - [91merror[0m[90m TS6133: [0m'startTime' is declared but its value is never read.
+
+[7m196[0m     const startTime = performance.now();
+[7m   [0m [91m          ~~~~~~~~~[0m
+
+[96msrc/components/LoggingDemo.vue[0m:[93m199[0m:[93m42[0m - [91merror[0m[90m TS2304: [0mCannot find name 'startTime'.
+
+[7m199[0m     const duration = performance.now() - startTime;
+[7m   [0m [91m                                         ~~~~~~~~~[0m
+
+[96msrc/components/LoggingDemo.vue[0m:[93m288[0m:[93m5[0m - [91merror[0m[90m TS2353: [0mObject literal may only specify known properties, and 'lastUpdated' does not exist in type '{ name: string; email: string; } | { name: string; email: string; }'.
+
+[7m288[0m     lastUpdated: new Date().toISOString(),
+[7m   [0m [91m    ~~~~~~~~~~~[0m
+
+[96msrc/components/PracticeMode/FeedbackDisplay.vue[0m:[93m276[0m:[93m25[0m - [91merror[0m[90m TS2532: [0mObject is possibly 'undefined'.
+
+[7m276[0m     const worstString = sortedMistakesByString.value[0][0];
+[7m   [0m [91m                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[96msrc/components/PracticeMode/FeedbackDisplay.vue[0m:[93m281[0m:[93m23[0m - [91merror[0m[90m TS2532: [0mObject is possibly 'undefined'.
+
+[7m281[0m     const worstFret = sortedMistakesByFret.value[0][0];
+[7m   [0m [91m                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[96msrc/components/PracticeMode/FeedbackDisplay.vue[0m:[93m375[0m:[93m7[0m - [91merror[0m[90m TS18048: [0m'nextTab' is possibly 'undefined'.
+
+[7m375[0m   if (nextTab.string !== string) return null;
+[7m   [0m [91m      ~~~~~~~[0m
+
+[96msrc/components/PracticeMode/FeedbackDisplay.vue[0m:[93m377[0m:[93m10[0m - [91merror[0m[90m TS18048: [0m'nextTab' is possibly 'undefined'.
+
+[7m377[0m   return nextTab.frets[0] || 0;
+[7m   [0m [91m         ~~~~~~~[0m
+
+[96msrc/composables/useAuthLogging.ts[0m:[93m103[0m:[93m23[0m - [91merror[0m[90m TS2379: [0mArgument of type '{ userId: string | undefined; sessionId: string; }' is not assignable to parameter of type 'Partial<LogContext>' with 'exactOptionalPropertyTypes: true'. Consider adding 'undefined' to the types of the target's properties.
+  Types of property 'userId' are incompatible.
+    Type 'string | undefined' is not assignable to type 'string'.
+      Type 'undefined' is not assignable to type 'string'.
+
+[7m103[0m     logger.setContext({
+[7m   [0m [91m                      ~[0m
+[7m104[0m       userId: user.userId,
+[7m   [0m [91m~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[7m105[0m       sessionId: sessionId.value,
+[7m   [0m [91m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[7m106[0m     });
+[7m   [0m [91m~~~~~[0m
+
+[96msrc/composables/useAuthLogging.ts[0m:[93m122[0m:[93m75[0m - [91merror[0m[90m TS2379: [0mArgument of type '{ event: string; success: boolean; method: string | undefined; provider: string | undefined; duration: number | undefined; attempts: number | undefined; reason: string | undefined; userId: string | undefined; sessionId: string; timestamp: string; }' is not assignable to parameter of type 'LogMetadata' with 'exactOptionalPropertyTypes: true'. Consider adding 'undefined' to the types of the target's properties.
+  Types of property 'duration' are incompatible.
+    Type 'number | undefined' is not assignable to type 'number'.
+      Type 'undefined' is not assignable to type 'number'.
+
+[7m122[0m     componentLogger[logLevel](`Authentication event: ${authEvent.event}`, {
+[7m   [0m [91m                                                                          ~[0m
+[7m123[0m       event: authEvent.event,
+[7m   [0m [91m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[7m...[0m 
+[7m133[0m       ...authEvent.metadata,
+[7m   [0m [91m~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[7m134[0m     });
+[7m   [0m [91m~~~~~[0m
+
+[96msrc/composables/useAuthLogging.ts[0m:[93m159[0m:[93m18[0m - [91merror[0m[90m TS2379: [0mArgument of type '{ event: string; success: boolean; method: string; duration: number | undefined; attempts: number | undefined; reason: string | undefined; }' is not assignable to parameter of type 'AuthEvent' with 'exactOptionalPropertyTypes: true'. Consider adding 'undefined' to the types of the target's properties.
+  Types of property 'duration' are incompatible.
+    Type 'number | undefined' is not assignable to type 'number'.
+      Type 'undefined' is not assignable to type 'number'.
+
+[7m159[0m     logAuthEvent({
+[7m   [0m [91m                 ~[0m
+[7m160[0m       event: 'login',
+[7m   [0m [91m~~~~~~~~~~~~~~~~~~~~~[0m
+[7m...[0m 
+[7m165[0m       reason,
+[7m   [0m [91m~~~~~~~~~~~~~[0m
+[7m166[0m     });
+[7m   [0m [91m~~~~~[0m
+
+[96msrc/composables/useAuthLogging.ts[0m:[93m193[0m:[93m23[0m - [91merror[0m[90m TS2379: [0mArgument of type '{ userId: undefined; }' is not assignable to parameter of type 'Partial<LogContext>' with 'exactOptionalPropertyTypes: true'. Consider adding 'undefined' to the types of the target's properties.
+  Types of property 'userId' are incompatible.
+    Type 'undefined' is not assignable to type 'string'.
+
+[7m193[0m     logger.setContext({
+[7m   [0m [91m                      ~[0m
+[7m194[0m       userId: undefined,
+[7m   [0m [91m~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[7m195[0m     });
+[7m   [0m [91m~~~~~[0m
+
+[96msrc/composables/useAuthLogging.ts[0m:[93m207[0m:[93m18[0m - [91merror[0m[90m TS2379: [0mArgument of type '{ event: string; success: boolean; method: string; duration: number | undefined; reason: string | undefined; }' is not assignable to parameter of type 'AuthEvent' with 'exactOptionalPropertyTypes: true'. Consider adding 'undefined' to the types of the target's properties.
+  Types of property 'duration' are incompatible.
+    Type 'number | undefined' is not assignable to type 'number'.
+      Type 'undefined' is not assignable to type 'number'.
+
+[7m207[0m     logAuthEvent({
+[7m   [0m [91m                 ~[0m
+[7m208[0m       event: 'registration',
+[7m   [0m [91m~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[7m...[0m 
+[7m212[0m       reason,
+[7m   [0m [91m~~~~~~~~~~~~~[0m
+[7m213[0m     });
+[7m   [0m [91m~~~~~[0m
+
+[96msrc/composables/useAuthLogging.ts[0m:[93m224[0m:[93m18[0m - [91merror[0m[90m TS2379: [0mArgument of type '{ event: string; success: boolean; method: "email" | "sms"; reason: string | undefined; }' is not assignable to parameter of type 'AuthEvent' with 'exactOptionalPropertyTypes: true'. Consider adding 'undefined' to the types of the target's properties.
+  Types of property 'reason' are incompatible.
+    Type 'string | undefined' is not assignable to type 'string'.
+      Type 'undefined' is not assignable to type 'string'.
+
+[7m224[0m     logAuthEvent({
+[7m   [0m [91m                 ~[0m
+[7m225[0m       event: 'password_reset',
+[7m   [0m [91m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[7m...[0m 
+[7m228[0m       reason,
+[7m   [0m [91m~~~~~~~~~~~~~[0m
+[7m229[0m     });
+[7m   [0m [91m~~~~~[0m
+
+[96msrc/composables/useAuthLogging.ts[0m:[93m375[0m:[93m63[0m - [91merror[0m[90m TS2379: [0mArgument of type '{ event: string; success: boolean; method: string | undefined; duration: number | undefined; attempts: number | undefined; reason: string | undefined; timestamp: string; }' is not assignable to parameter of type 'LogMetadata' with 'exactOptionalPropertyTypes: true'. Consider adding 'undefined' to the types of the target's properties.
+  Types of property 'duration' are incompatible.
+    Type 'number | undefined' is not assignable to type 'number'.
+      Type 'undefined' is not assignable to type 'number'.
+
+[7m375[0m     logger.info(`Login ${success ? 'successful' : 'failed'}`, {
+[7m   [0m [91m                                                              ~[0m
+[7m376[0m       event: 'login',
+[7m   [0m [91m~~~~~~~~~~~~~~~~~~~~~[0m
+[7m...[0m 
+[7m382[0m       timestamp: new Date().toISOString(),
+[7m   [0m [91m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[7m383[0m     });
+[7m   [0m [91m~~~~~[0m
+
+[96msrc/composables/useCache.ts[0m:[93m7[0m:[93m1[0m - [91merror[0m[90m TS6133: [0m'useLogging' is declared but its value is never read.
+
+[7m7[0m import { useLogging } from '@/composables/useLogging';
+[7m [0m [91m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[96msrc/composables/useCache.ts[0m:[93m77[0m:[93m62[0m - [91merror[0m[90m TS2379: [0mArgument of type '{ dependencies: string[] | undefined; version: string | undefined; }' is not assignable to parameter of type '{ dependencies?: string[]; version?: string; metadata?: Record<string, any>; }' with 'exactOptionalPropertyTypes: true'. Consider adding 'undefined' to the types of the target's properties.
+  Types of property 'dependencies' are incompatible.
+    Type 'string[] | undefined' is not assignable to type 'string[]'.
+      Type 'undefined' is not assignable to type 'string[]'.
+
+[7m77[0m       await cacheManager.set(configKey, keyRef.value, value, {
+[7m  [0m [91m                                                             ~[0m
+[7m78[0m         dependencies: options.dependencies,
+[7m  [0m [91m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[7m79[0m         version: options.version
+[7m  [0m [91m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[7m80[0m       });
+[7m  [0m [91m~~~~~~~[0m
+
+[96msrc/composables/useCache.ts[0m:[93m188[0m:[93m10[0m - [91merror[0m[90m TS2379: [0mArgument of type '{ forceRefresh: boolean; backgroundRefresh: boolean | undefined; }' is not assignable to parameter of type 'ApiCacheOptions' with 'exactOptionalPropertyTypes: true'. Consider adding 'undefined' to the types of the target's properties.
+  Types of property 'backgroundRefresh' are incompatible.
+    Type 'boolean | undefined' is not assignable to type 'boolean'.
+      Type 'undefined' is not assignable to type 'boolean'.
+
+[7m188[0m       }, {
+[7m   [0m [91m         ~[0m
+[7m189[0m         forceRefresh: force,
+[7m   [0m [91m~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[7m190[0m         backgroundRefresh: options.staleWhileRevalidate
+[7m   [0m [91m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[7m191[0m       });
+[7m   [0m [91m~~~~~~~[0m
+
+[96msrc/composables/useCache.ts[0m:[93m280[0m:[93m11[0m - [91merror[0m[90m TS2353: [0mObject literal may only specify known properties, and 'songId' does not exist in type 'MediaCacheOptions'.
+
+[7m280[0m           songId: options.songId
+[7m   [0m [91m          ~~~~~~[0m
+
+[96msrc/composables/useCache.ts[0m:[93m286[0m:[93m11[0m - [91merror[0m[90m TS2353: [0mObject literal may only specify known properties, and 'songId' does not exist in type 'MediaCacheOptions'.
+
+[7m286[0m           songId: options.songId
+[7m   [0m [91m          ~~~~~~[0m
+
+[96msrc/composables/useCache.ts[0m:[93m381[0m:[93m7[0m - [91merror[0m[90m TS2304: [0mCannot find name 'logger'.
+
+[7m381[0m       logger.warn('Failed to load practice progress', { operation: 'loadProgress', songId: songIdRef.value }, err);
+[7m   [0m [91m      ~~~~~~[0m
+
+[96msrc/main.ts[0m:[93m49[0m:[93m23[0m - [91merror[0m[90m TS2339: [0mProperty 'name' does not exist on type '{}'.
+
+[7m49[0m       errorType: err?.name || 'Unknown',
+[7m  [0m [91m                      ~~~~[0m
+
+[96msrc/main.ts[0m:[93m50[0m:[93m26[0m - [91merror[0m[90m TS2339: [0mProperty 'message' does not exist on type '{}'.
+
+[7m50[0m       errorMessage: err?.message || 'No message',
+[7m  [0m [91m                         ~~~~~~~[0m
+
+[96msrc/main.ts[0m:[93m53[0m:[93m24[0m - [91merror[0m[90m TS2339: [0mProperty '$route' does not exist on type 'ComponentPublicInstance<{}, {}, {}, {}, {}, {}, {}, {}, false, ComponentOptionsBase<any, any, any, any, any, any, any, any, any, {}, {}, string, {}, {}, {}, string, ComponentProvideOptions>, ... 4 more ..., any>'.
+
+[7m53[0m       route: instance?.$route?.path || 'Unknown',
+[7m  [0m [91m                       ~~~~~~[0m
+
+[96msrc/main.ts[0m:[93m57[0m:[93m19[0m - [91merror[0m[90m TS2339: [0mProperty 'stack' does not exist on type '{}'.
+
+[7m57[0m       stack: err?.stack,
+[7m  [0m [91m                  ~~~~~[0m
+
+[96msrc/main.ts[0m:[93m66[0m:[93m65[0m - [91merror[0m[90m TS2345: [0mArgument of type 'unknown' is not assignable to parameter of type 'Error | undefined'.
+
+[7m66[0m     globalLogger.error('Global Vue error caught', errorContext, err);
+[7m  [0m [91m                                                                ~~~[0m
+
+[96msrc/main.ts[0m:[93m82[0m:[93m21[0m - [91merror[0m[90m TS2339: [0mProperty 'stack' does not exist on type '{}'.
+
+[7m82[0m         stack: err?.stack,
+[7m  [0m [91m                    ~~~~~[0m
+
+[96msrc/main.ts[0m:[93m92[0m:[93m14[0m - [91merror[0m[90m TS2339: [0mProperty 'name' does not exist on type '{}'.
+
+[7m92[0m     if (err?.name === 'ChunkLoadError' || err?.message?.includes('Loading chunk')) {
+[7m  [0m [91m             ~~~~[0m
+
+[96msrc/main.ts[0m:[93m92[0m:[93m48[0m - [91merror[0m[90m TS2339: [0mProperty 'message' does not exist on type '{}'.
+
+[7m92[0m     if (err?.name === 'ChunkLoadError' || err?.message?.includes('Loading chunk')) {
+[7m  [0m [91m                                               ~~~~~~~[0m
+
+[96msrc/main.ts[0m:[93m95[0m:[93m21[0m - [91merror[0m[90m TS2339: [0mProperty 'name' does not exist on type '{}'.
+
+[7m95[0m     } else if (err?.name === 'NetworkError') {
+[7m  [0m [91m                    ~~~~[0m
+
+[96msrc/main.ts[0m:[93m102[0m:[93m70[0m - [91merror[0m[90m TS2339: [0mProperty 'message' does not exist on type '{}'.
+
+[7m102[0m     globalLogger.fatal('Error handler failed', { originalError: err?.message, handlerError: handlerError?.message }, handlerError);
+[7m   [0m [91m                                                                     ~~~~~~~[0m
+
+[96msrc/main.ts[0m:[93m102[0m:[93m107[0m - [91merror[0m[90m TS2339: [0mProperty 'message' does not exist on type '{}'.
+
+[7m102[0m     globalLogger.fatal('Error handler failed', { originalError: err?.message, handlerError: handlerError?.message }, handlerError);
+[7m   [0m [91m                                                                                                          ~~~~~~~[0m
+
+[96msrc/main.ts[0m:[93m102[0m:[93m118[0m - [91merror[0m[90m TS2345: [0mArgument of type 'unknown' is not assignable to parameter of type 'Error | undefined'.
+
+[7m102[0m     globalLogger.fatal('Error handler failed', { originalError: err?.message, handlerError: handlerError?.message }, handlerError);
+[7m   [0m [91m                                                                                                                     ~~~~~~~~~~~~[0m
+
+[96msrc/plugins/logger.ts[0m:[93m35[0m:[93m7[0m - [91merror[0m[90m TS2353: [0mObject literal may only specify known properties, and 'framework' does not exist in type 'Partial<LogContext>'.
+
+[7m35[0m       framework: 'Vue.js',
+[7m  [0m [91m      ~~~~~~~~~[0m
+
+[96msrc/plugins/logger.ts[0m:[93m113[0m:[93m33[0m - [91merror[0m[90m TS2339: [0mProperty 'loadEventEnd' does not exist on type 'PerformanceEntry'.
+
+[7m113[0m                 loadTime: entry.loadEventEnd - entry.loadEventStart,
+[7m   [0m [91m                                ~~~~~~~~~~~~[0m
+
+[96msrc/plugins/logger.ts[0m:[93m113[0m:[93m54[0m - [91merror[0m[90m TS2339: [0mProperty 'loadEventStart' does not exist on type 'PerformanceEntry'.
+
+[7m113[0m                 loadTime: entry.loadEventEnd - entry.loadEventStart,
+[7m   [0m [91m                                                     ~~~~~~~~~~~~~~[0m
+
+[96msrc/plugins/logger.ts[0m:[93m114[0m:[93m41[0m - [91merror[0m[90m TS2339: [0mProperty 'domContentLoadedEventEnd' does not exist on type 'PerformanceEntry'.
+
+[7m114[0m                 domContentLoaded: entry.domContentLoadedEventEnd - entry.domContentLoadedEventStart,
+[7m   [0m [91m                                        ~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[96msrc/plugins/logger.ts[0m:[93m114[0m:[93m74[0m - [91merror[0m[90m TS2339: [0mProperty 'domContentLoadedEventStart' does not exist on type 'PerformanceEntry'.
+
+[7m114[0m                 domContentLoaded: entry.domContentLoadedEventEnd - entry.domContentLoadedEventStart,
+[7m   [0m [91m                                                                         ~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[96msrc/plugins/logger.ts[0m:[93m115[0m:[93m35[0m - [91merror[0m[90m TS2339: [0mProperty 'responseEnd' does not exist on type 'PerformanceEntry'.
+
+[7m115[0m                 firstPaint: entry.responseEnd - entry.requestStart,
+[7m   [0m [91m                                  ~~~~~~~~~~~[0m
+
+[96msrc/plugins/logger.ts[0m:[93m115[0m:[93m55[0m - [91merror[0m[90m TS2339: [0mProperty 'requestStart' does not exist on type 'PerformanceEntry'.
+
+[7m115[0m                 firstPaint: entry.responseEnd - entry.requestStart,
+[7m   [0m [91m                                                      ~~~~~~~~~~~~[0m
+
+[96msrc/services/api.ts[0m:[93m4[0m:[93m60[0m - [91merror[0m[90m TS6133: [0m'ApiError' is declared but its value is never read.
+
+[7m4[0m import { API_CONFIG, buildApiUrl, type BackendApiResponse, ApiError } from '@/config/api';
+[7m [0m [91m                                                           ~~~~~~~~[0m
+
+[96msrc/services/api.ts[0m:[93m72[0m:[93m20[0m - [91merror[0m[90m TS6133: [0m'timeout' is declared but its value is never read.
+
+[7m72[0m   private readonly timeout = API_CONFIG.timeout;
+[7m  [0m [91m                   ~~~~~~~[0m
+
+[96msrc/services/audio-capture.ts[0m:[93m60[0m:[93m11[0m - [91merror[0m[90m TS2353: [0mObject literal may only specify known properties, and 'latency' does not exist in type 'MediaTrackConstraints'.
+
+[7m60[0m           latency: 0, // Minimize latency
+[7m  [0m [91m          ~~~~~~~[0m
+
+[96msrc/services/audio-capture.ts[0m:[93m238[0m:[93m14[0m - [91merror[0m[90m TS2532: [0mObject is possibly 'undefined'.
+
+[7m238[0m       sum += dataArray[i] * dataArray[i];
+[7m   [0m [91m             ~~~~~~~~~~~~[0m
+
+[96msrc/services/audio-capture.ts[0m:[93m238[0m:[93m29[0m - [91merror[0m[90m TS2532: [0mObject is possibly 'undefined'.
+
+[7m238[0m       sum += dataArray[i] * dataArray[i];
+[7m   [0m [91m                            ~~~~~~~~~~~~[0m
+
+[96msrc/services/audio-capture.ts[0m:[93m296[0m:[93m10[0m - [91merror[0m[90m TS2554: [0mExpected 1-2 arguments, but got 3.
+
+[7m296[0m       }, error as Error);
+[7m   [0m [91m         ~~~~~~~~~~~~~~[0m
+
+[96msrc/services/cache/index.ts[0m:[93m45[0m:[93m8[0m - [91merror[0m[90m TS2307: [0mCannot find module '../composables/useCache' or its corresponding type declarations.
+
+[7m45[0m } from '../composables/useCache';
+[7m  [0m [91m       ~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[96msrc/services/cache/index.ts[0m:[93m115[0m:[93m8[0m - [91merror[0m[90m TS2554: [0mExpected 1-2 arguments, but got 3.
+
+[7m115[0m     }, error as Error);
+[7m   [0m [91m       ~~~~~~~~~~~~~~[0m
+
+[96msrc/services/cache/index.ts[0m:[93m148[0m:[93m7[0m - [91merror[0m[90m TS2304: [0mCannot find name 'mediaCache'.
+
+[7m148[0m       mediaCache.optimizeStorage(),
+[7m   [0m [91m      ~~~~~~~~~~[0m
+
+[96msrc/services/cache/providers/hybrid-cache.ts[0m:[93m242[0m:[93m10[0m - [91merror[0m[90m TS2554: [0mExpected 1-2 arguments, but got 3.
+
+[7m242[0m       }, error as Error);
+[7m   [0m [91m         ~~~~~~~~~~~~~~[0m
+
+[96msrc/services/cache/providers/indexeddb-cache.ts[0m:[93m10[0m:[93m11[0m - [91merror[0m[90m TS6196: [0m'IndexedDBSchema' is declared but never used.
+
+[7m10[0m interface IndexedDBSchema {
+[7m  [0m [91m          ~~~~~~~~~~~~~~~[0m
+
+[96msrc/services/cache/providers/indexeddb-cache.ts[0m:[93m105[0m:[93m10[0m - [91merror[0m[90m TS2554: [0mExpected 1-2 arguments, but got 3.
+
+[7m105[0m       }, error as Error);
+[7m   [0m [91m         ~~~~~~~~~~~~~~[0m
+
+[96msrc/services/cache/providers/indexeddb-cache.ts[0m:[93m117[0m:[93m13[0m - [91merror[0m[90m TS2375: [0mType '{ key: string; data: T; timestamp: number; ttl: number; version: string | undefined; dependencies: string[] | undefined; namespace: string | undefined; metadata: { strategy: string; ttl?: number; ... 7 more ...; metadata?: Record<string, any> | undefined; }; }' is not assignable to type 'CacheEntry<T> & { namespace?: string; }' with 'exactOptionalPropertyTypes: true'. Consider adding 'undefined' to the types of the target's properties.
+  Type '{ key: string; data: T; timestamp: number; ttl: number; version: string | undefined; dependencies: string[] | undefined; namespace: string | undefined; metadata: { strategy: string; ttl?: number; ... 7 more ...; metadata?: Record<string, any> | undefined; }; }' is not assignable to type '{ namespace?: string; }' with 'exactOptionalPropertyTypes: true'. Consider adding 'undefined' to the types of the target's properties.
+    Types of property 'namespace' are incompatible.
+      Type 'string | undefined' is not assignable to type 'string'.
+        Type 'undefined' is not assignable to type 'string'.
+
+[7m117[0m       const entry: CacheEntry<T> & { namespace?: string } = {
+[7m   [0m [91m            ~~~~~[0m
+
+[96msrc/services/cache/providers/indexeddb-cache.ts[0m:[93m143[0m:[93m32[0m - [91merror[0m[90m TS6133: [0m'event' is declared but its value is never read.
+
+[7m143[0m         transaction.onerror = (event) => {
+[7m   [0m [91m                               ~~~~~[0m
+
+[96msrc/services/cache/providers/indexeddb-cache.ts[0m:[93m203[0m:[93m15[0m - [91merror[0m[90m TS6133: [0m'index' is declared but its value is never read.
+
+[7m203[0m         const index = store.index('namespace');
+[7m   [0m [91m              ~~~~~[0m
+
+[96msrc/services/cache/providers/indexeddb-cache.ts[0m:[93m468[0m:[93m10[0m - [91merror[0m[90m TS2554: [0mExpected 1-2 arguments, but got 3.
+
+[7m468[0m       }, error as Error);
+[7m   [0m [91m         ~~~~~~~~~~~~~~[0m
+
+[96msrc/services/cache/sw-manager.ts[0m:[93m281[0m:[93m9[0m - [91merror[0m[90m TS2412: [0mType 'Uint8Array<ArrayBufferLike> | undefined' is not assignable to type 'string | BufferSource | null | undefined' with 'exactOptionalPropertyTypes: true'. Consider adding 'undefined' to the type of the target.
+
+[7m281[0m         applicationServerKey: vapidPublicKey ? this.urlBase64ToUint8Array(vapidPublicKey) : undefined
+[7m   [0m [91m        ~~~~~~~~~~~~~~~~~~~~[0m
+
+[96msrc/services/cache/sw-manager.ts[0m:[93m412[0m:[93m14[0m - [91merror[0m[90m TS2554: [0mExpected 1-2 arguments, but got 3.
+
+[7m412[0m           }, error as Error);
+[7m   [0m [91m             ~~~~~~~~~~~~~~[0m
+
+[96msrc/services/cached-api.ts[0m:[93m54[0m:[93m7[0m - [91merror[0m[90m TS2379: [0mArgument of type '{ forceRefresh: boolean | undefined; backgroundRefresh: boolean; dependencies: string[]; }' is not assignable to parameter of type 'ApiCacheOptions' with 'exactOptionalPropertyTypes: true'. Consider adding 'undefined' to the types of the target's properties.
+  Types of property 'forceRefresh' are incompatible.
+    Type 'boolean | undefined' is not assignable to type 'boolean'.
+      Type 'undefined' is not assignable to type 'boolean'.
+
+[7m 54[0m       {
+[7m   [0m [91m      ~[0m
+[7m 55[0m         forceRefresh: options.forceRefresh,
+[7m   [0m [91m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[7m...[0m 
+[7m 57[0m         dependencies: ['songs', 'search'],
+[7m   [0m [91m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[7m 58[0m       }
+[7m   [0m [91m~~~~~~~[0m
+
+[96msrc/services/cached-api.ts[0m:[93m68[0m:[93m7[0m - [91merror[0m[90m TS2379: [0mArgument of type '{ forceRefresh: boolean | undefined; backgroundRefresh: boolean; dependencies: string[]; }' is not assignable to parameter of type 'ApiCacheOptions' with 'exactOptionalPropertyTypes: true'. Consider adding 'undefined' to the types of the target's properties.
+  Types of property 'forceRefresh' are incompatible.
+    Type 'boolean | undefined' is not assignable to type 'boolean'.
+      Type 'undefined' is not assignable to type 'boolean'.
+
+[7m 68[0m       {
+[7m   [0m [91m      ~[0m
+[7m 69[0m         forceRefresh: options.forceRefresh,
+[7m   [0m [91m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[7m...[0m 
+[7m 71[0m         dependencies: ['songs', 'popular'],
+[7m   [0m [91m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[7m 72[0m       }
+[7m   [0m [91m~~~~~~~[0m
+
+[96msrc/services/cached-api.ts[0m:[93m86[0m:[93m7[0m - [91merror[0m[90m TS2379: [0mArgument of type '{ forceRefresh: boolean | undefined; backgroundRefresh: boolean; dependencies: string[]; }' is not assignable to parameter of type 'ApiCacheOptions' with 'exactOptionalPropertyTypes: true'. Consider adding 'undefined' to the types of the target's properties.
+  Types of property 'forceRefresh' are incompatible.
+    Type 'boolean | undefined' is not assignable to type 'boolean'.
+      Type 'undefined' is not assignable to type 'boolean'.
+
+[7m 86[0m       {
+[7m   [0m [91m      ~[0m
+[7m 87[0m         forceRefresh: options.forceRefresh,
+[7m   [0m [91m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[7m...[0m 
+[7m 89[0m         dependencies: [`song:${id}`, 'songs'],
+[7m   [0m [91m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[7m 90[0m       }
+[7m   [0m [91m~~~~~~~[0m
+
+[96msrc/services/cached-api.ts[0m:[93m100[0m:[93m7[0m - [91merror[0m[90m TS2379: [0mArgument of type '{ forceRefresh: boolean | undefined; dependencies: string[]; }' is not assignable to parameter of type 'ApiCacheOptions' with 'exactOptionalPropertyTypes: true'. Consider adding 'undefined' to the types of the target's properties.
+  Types of property 'forceRefresh' are incompatible.
+    Type 'boolean | undefined' is not assignable to type 'boolean'.
+      Type 'undefined' is not assignable to type 'boolean'.
+
+[7m100[0m       {
+[7m   [0m [91m      ~[0m
+[7m101[0m         forceRefresh: options.forceRefresh,
+[7m   [0m [91m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[7m102[0m         dependencies: ['tuning', 'reference'],
+[7m   [0m [91m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[7m103[0m       }
+[7m   [0m [91m~~~~~~~[0m
+
+[96msrc/services/cached-api.ts[0m:[93m123[0m:[93m7[0m - [91merror[0m[90m TS2379: [0mArgument of type '{ forceRefresh: boolean | undefined; dependencies: string[]; }' is not assignable to parameter of type 'ApiCacheOptions' with 'exactOptionalPropertyTypes: true'. Consider adding 'undefined' to the types of the target's properties.
+  Types of property 'forceRefresh' are incompatible.
+    Type 'boolean | undefined' is not assignable to type 'boolean'.
+      Type 'undefined' is not assignable to type 'boolean'.
+
+[7m123[0m       {
+[7m   [0m [91m      ~[0m
+[7m124[0m         forceRefresh: options.forceRefresh,
+[7m   [0m [91m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[7m125[0m         dependencies: ['tuning', 'analysis'],
+[7m   [0m [91m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[7m126[0m       }
+[7m   [0m [91m~~~~~~~[0m
+
+[96msrc/services/cached-api.ts[0m:[93m165[0m:[93m10[0m - [91merror[0m[90m TS2554: [0mExpected 1-2 arguments, but got 3.
+
+[7m165[0m       }, error as Error);
+[7m   [0m [91m         ~~~~~~~~~~~~~~[0m
+
+[96msrc/services/cached-api.ts[0m:[93m225[0m:[93m11[0m - [91merror[0m[90m TS6133: [0m'buildSearchKey' is declared but its value is never read.
+
+[7m225[0m   private buildSearchKey(request: SearchSongRequest): string {
+[7m   [0m [91m          ~~~~~~~~~~~~~~[0m
+
+[96msrc/services/index.ts[0m:[93m6[0m:[93m1[0m - [91merror[0m[90m TS2308: [0mModule './audio-capture' has already exported a member named 'ErrorCallback'. Consider explicitly re-exporting to resolve the ambiguity.
+
+[7m6[0m export * from './tuning-websocket'
+[7m [0m [91m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[96msrc/services/logger.ts[0m:[93m112[0m:[93m5[0m - [91merror[0m[90m TS2375: [0mType '{ environment: "development" | "production" | "test"; version: string | undefined; userAgent: string; sessionId: string; timestamp: string; }' is not assignable to type 'LogContext' with 'exactOptionalPropertyTypes: true'. Consider adding 'undefined' to the types of the target's properties.
+  Types of property 'version' are incompatible.
+    Type 'string | undefined' is not assignable to type 'string'.
+      Type 'undefined' is not assignable to type 'string'.
+
+[7m112[0m     this.context = {
+[7m   [0m [91m    ~~~~~~~~~~~~[0m
+
+[96msrc/services/logger.ts[0m:[93m179[0m:[93m11[0m - [91merror[0m[90m TS2375: [0mType '{ timestamp: string; category: "navigation" | "user" | "http" | "console" | "system"; message: string; level: LogLevel; data: Record<string, any> | undefined; }' is not assignable to type 'Breadcrumb' with 'exactOptionalPropertyTypes: true'. Consider adding 'undefined' to the types of the target's properties.
+  Types of property 'data' are incompatible.
+    Type 'Record<string, any> | undefined' is not assignable to type 'Record<string, any>'.
+      Type 'undefined' is not assignable to type 'Record<string, any>'.
+
+[7m179[0m     const breadcrumb: Breadcrumb = {
+[7m   [0m [91m          ~~~~~~~~~~[0m
+
+[96msrc/services/logger.ts[0m:[93m199[0m:[93m9[0m - [91merror[0m[90m TS2532: [0mObject is possibly 'undefined'.
+
+[7m199[0m     if (this.config.sampleRate < 1.0 && Math.random() > this.config.sampleRate) {
+[7m   [0m [91m        ~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[96msrc/services/logger.ts[0m:[93m199[0m:[93m57[0m - [91merror[0m[90m TS2532: [0mObject is possibly 'undefined'.
+
+[7m199[0m     if (this.config.sampleRate < 1.0 && Math.random() > this.config.sampleRate) {
+[7m   [0m [91m                                                        ~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[96msrc/services/logger.ts[0m:[93m214[0m:[93m11[0m - [91merror[0m[90m TS2375: [0mType '{ level: LogLevel; message: string; timestamp: string; context: { userId?: string; sessionId?: string; route?: string; component?: string; feature?: string; environment?: string; version?: string; userAgent?: string; timestamp?: string; }; metadata: LogMetadata | undefined; }' is not assignable to type 'LogEntry' with 'exactOptionalPropertyTypes: true'. Consider adding 'undefined' to the types of the target's properties.
+  Types of property 'metadata' are incompatible.
+    Type 'LogMetadata | undefined' is not assignable to type 'LogMetadata'.
+      Type 'undefined' is not assignable to type 'LogMetadata'.
+
+[7m214[0m     const entry: LogEntry = {
+[7m   [0m [91m          ~~~~~[0m
+
+[96msrc/services/logger.ts[0m:[93m223[0m:[93m7[0m - [91merror[0m[90m TS2375: [0mType '{ name: string; message: string; stack: string | undefined; cause: unknown; }' is not assignable to type '{ name: string; message: string; stack?: string; cause?: any; }' with 'exactOptionalPropertyTypes: true'. Consider adding 'undefined' to the types of the target's properties.
+  Types of property 'stack' are incompatible.
+    Type 'string | undefined' is not assignable to type 'string'.
+      Type 'undefined' is not assignable to type 'string'.
+
+[7m223[0m       entry.error = {
+[7m   [0m [91m      ~~~~~~~~~~~[0m
+
+[96msrc/services/tuning-websocket.ts[0m:[93m74[0m:[93m15[0m - [91merror[0m[90m TS6133: [0m'baseUrl' is declared but its value is never read.
+
+[7m74[0m   constructor(baseUrl?: string) {
+[7m  [0m [91m              ~~~~~~~[0m
+
+[96msrc/stores/practice.ts[0m:[93m6[0m:[93m1[0m - [91merror[0m[90m TS6192: [0mAll imports in import declaration are unused.
+
+[7m6[0m import { buildWsUrl, WS_CONFIG } from '@/config/api';
+[7m [0m [91m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[96msrc/views/HomeView.vue[0m:[93m192[0m:[93m25[0m - [91merror[0m[90m TS2339: [0mProperty 'logPageView' does not exist on type '{ logClick: (element: string, metadata?: LogMetadata | undefined) => void; logFormSubmit: (formName: string, metadata?: LogMetadata | undefined) => void; logFormInput: (fieldName: string, metadata?: LogMetadata | undefined) => void; logNavigation: (destination: string, metadata?: LogMetadata | undefined) => void; lo...'.
+
+[7m192[0m   userInteractionLogger.logPageView('/home', {
+[7m   [0m [91m                        ~~~~~~~~~~~[0m
+
+[96msrc/views/ProgressionDetailView.vue[0m:[93m6[0m:[93m17[0m - [91merror[0m[90m TS2339: [0mProperty '$router' does not exist on type 'CreateComponentPublicInstanceWithMixins<ToResolvedProps<{}, {}>, {}, {}, {}, {}, ComponentOptionsMixin, ComponentOptionsMixin, {}, PublicProps, ... 16 more ..., {}>'.
+
+[7m6[0m         @click="$router.go(-1)"
+[7m [0m [91m                ~~~~~~~[0m
+
+[96msrc/views/ProgressionDetailView.vue[0m:[93m19[0m:[93m30[0m - [91merror[0m[90m TS2339: [0mProperty '$route' does not exist on type 'CreateComponentPublicInstanceWithMixins<ToResolvedProps<{}, {}>, {}, {}, {}, {}, ComponentOptionsMixin, ComponentOptionsMixin, {}, PublicProps, ... 16 more ..., {}>'.
+
+[7m19[0m           Progression ID: {{ $route.params.id }}
+[7m  [0m [91m                             ~~~~~~[0m
+
+[96msrc/views/SongDetailView.vue[0m:[93m6[0m:[93m17[0m - [91merror[0m[90m TS2339: [0mProperty '$router' does not exist on type 'CreateComponentPublicInstanceWithMixins<ToResolvedProps<{}, {}>, {}, {}, {}, {}, ComponentOptionsMixin, ComponentOptionsMixin, {}, PublicProps, ... 16 more ..., {}>'.
+
+[7m6[0m         @click="$router.go(-1)"
+[7m [0m [91m                ~~~~~~~[0m
+
+[96msrc/views/SongDetailView.vue[0m:[93m19[0m:[93m23[0m - [91merror[0m[90m TS2339: [0mProperty '$route' does not exist on type 'CreateComponentPublicInstanceWithMixins<ToResolvedProps<{}, {}>, {}, {}, {}, {}, ComponentOptionsMixin, ComponentOptionsMixin, {}, PublicProps, ... 16 more ..., {}>'.
+
+[7m19[0m           Song ID: {{ $route.params.id }}
+[7m  [0m [91m                      ~~~~~~[0m
+
+
+Found 84 errors in 21 files.
+
+Errors  Files
+     6  src/components/examples/CachedSongSearch.vue[90m:196[0m
+     3  src/components/LoggingDemo.vue[90m:196[0m
+     4  src/components/PracticeMode/FeedbackDisplay.vue[90m:276[0m
+     7  src/composables/useAuthLogging.ts[90m:103[0m
+     6  src/composables/useCache.ts[90m:7[0m
+    12  src/main.ts[90m:49[0m
+     7  src/plugins/logger.ts[90m:35[0m
+     2  src/services/api.ts[90m:4[0m
+     4  src/services/audio-capture.ts[90m:60[0m
+     3  src/services/cache/index.ts[90m:45[0m
+     1  src/services/cache/providers/hybrid-cache.ts[90m:242[0m
+     6  src/services/cache/providers/indexeddb-cache.ts[90m:10[0m
+     2  src/services/cache/sw-manager.ts[90m:281[0m
+     7  src/services/cached-api.ts[90m:54[0m
+     1  src/services/index.ts[90m:6[0m
+     6  src/services/logger.ts[90m:112[0m
+     1  src/services/tuning-websocket.ts[90m:74[0m
+     1  src/stores/practice.ts[90m:6[0m
+     1  src/views/HomeView.vue[90m:192[0m
+     2  src/views/ProgressionDetailView.vue[90m:6[0m
+     2  src/views/SongDetailView.vue[90m:6[0m

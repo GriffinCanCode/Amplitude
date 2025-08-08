@@ -1,0 +1,13 @@
+/* Loading spinner */
+.spinner {
+  animation: spin 1s linear infinite;
+  border-radius: 50%;
+  border: 2px solid oklch(0.82 0.01 240);
+  border-top-color: oklch(0.45 0.02 240);
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}

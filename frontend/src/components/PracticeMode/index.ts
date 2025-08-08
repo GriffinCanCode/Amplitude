@@ -1,0 +1,6 @@
+export { default as CameraView } from './CameraView.vue'
+export { default as ChordDetection } from './ChordDetection.vue'
+export { default as FeedbackDisplay } from './FeedbackDisplay.vue'
+export { default as FretboardView } from './FretboardView.vue'
+export { default as FretCalibration } from './FretCalibration.vue'
+export { default as PracticeControls } from './PracticeControls.vue'
